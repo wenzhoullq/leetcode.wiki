@@ -8,14 +8,42 @@
 
 最为简单的BFS
 
+## 题目
+
+[297. 二叉树的序列化与反序列化](https://leetcode-cn.com/problems/serialize-and-deserialize-binary-tree/)
+
+[397. 整数替换](https://leetcode-cn.com/problems/integer-replacement/)
+
+[429. N 叉树的层序遍历](https://leetcode-cn.com/problems/n-ary-tree-level-order-traversal/)
+
+[690. 员工的重要性](https://leetcode-cn.com/problems/employee-importance/)
+ 
+
+
+[1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
+
 ## 多状态BFS
 
 ## 分析
 
-重点在于类的设计和**状态的变化**
+重点在于类的设计和**状态的变化**，甚至某些题会有时间的考虑
 
 ## 题目
 
 [403. 青蛙过河](https://leetcode-cn.com/problems/frog-jump/)
 
 [488. 祖玛游戏](https://leetcode-cn.com/problems/zuma-game/)
+
+[838. 推多米诺](https://leetcode-cn.com/problems/push-dominoes/submissions/)（多米诺类会考虑到时间问题，在新的状态下不急于加入Q，而是将加入一个暂时队列，如果两次受力则去除）
+
+## BFS+XX
+
+## 分析
+
+考察两个以上的知识点，BFS+别的知识点
+
+## 题目
+
+[778. 水位上升的泳池中游泳](https://leetcode-cn.com/problems/swim-in-rising-water/)
+
+[]()
