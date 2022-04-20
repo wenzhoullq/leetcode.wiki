@@ -10,6 +10,8 @@
 
 ## 题目
 
+[127. 单词接龙](https://leetcode-cn.com/problems/word-ladder/)
+
 [297. 二叉树的序列化与反序列化](https://leetcode-cn.com/problems/serialize-and-deserialize-binary-tree/)
 
 [397. 整数替换](https://leetcode-cn.com/problems/integer-replacement/)
@@ -18,7 +20,7 @@
 
 [690. 员工的重要性](https://leetcode-cn.com/problems/employee-importance/)
  
-
+[773. 滑动谜题](https://leetcode-cn.com/problems/sliding-puzzle/)
 
 [1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
 
@@ -35,6 +37,8 @@
 [488. 祖玛游戏](https://leetcode-cn.com/problems/zuma-game/)
 
 [838. 推多米诺](https://leetcode-cn.com/problems/push-dominoes/submissions/)（多米诺类会考虑到时间问题，在新的状态下不急于加入Q，而是将加入一个暂时队列，如果两次受力则去除）
+
+[909. 蛇梯棋](https://leetcode-cn.com/problems/snakes-and-ladders/)
 
 ## BFS+XX
 
