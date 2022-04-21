@@ -22,6 +22,8 @@
  
 [773. 滑动谜题](https://leetcode-cn.com/problems/sliding-puzzle/)
 
+[1036. 逃离大迷宫](https://leetcode-cn.com/problems/escape-a-large-maze/)//值得注意的是，因为区域过大，不能使用visit[][]，需要使用hash算法的HashSet来替代，然后通过访问的格子数来确定是否被封锁
+
 [1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
 
 ## 多状态BFS
