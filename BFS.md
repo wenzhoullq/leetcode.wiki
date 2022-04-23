@@ -26,7 +26,6 @@
 
 [1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
 
-[1162. 地图分析](https://leetcode-cn.com/problems/as-far-from-land-as-possible/) 多源BFS是最多
 ## 多状态BFS
 
 ## 分析
@@ -42,6 +41,18 @@
 [838. 推多米诺](https://leetcode-cn.com/problems/push-dominoes/submissions/)（多米诺类会考虑到时间问题，在新的状态下不急于加入Q，而是将加入一个暂时队列，如果两次受力则去除）
 
 [909. 蛇梯棋](https://leetcode-cn.com/problems/snakes-and-ladders/)
+
+## 多源BFS
+
+## 分析
+
+多源BFS关键词是最多
+
+## 题目
+
+[1162. 地图分析](https://leetcode-cn.com/problems/as-far-from-land-as-possible/)
+
+[1765. 地图中的最高点](https://leetcode-cn.com/problems/map-of-highest-peak/)
 
 ## BFS+XX
 
