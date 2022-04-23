@@ -52,4 +52,10 @@
 
 [778. 水位上升的泳池中游泳](https://leetcode-cn.com/problems/swim-in-rising-water/)
 
-[]()
+## 构图+BFS
+
+## 分析
+难点在于构图
+
+## 题目
+[815. 公交路线](https://leetcode-cn.com/problems/bus-routes/) 难点在于**构图**，因为很容易出稀疏矩阵，因此用路线当作对象，然后遍历访问，**对访问过的点和路线进行删除做到枝剪**
