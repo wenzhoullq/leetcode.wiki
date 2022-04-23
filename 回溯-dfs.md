@@ -139,7 +139,11 @@ direct回溯最主要在于对四个方向回溯
 
 ### 题目
 
+[1020. 飞地的数量](https://leetcode-cn.com/problems/number-of-enclaves/)与普通的direct不同的是，它是从边缘开始访问，访问所有能访问的点
+
 [1219. 黄金矿工](https://leetcode-cn.com/problems/path-with-maximum-gold/)
+
+
 
 ## 非direct回溯
 
