@@ -180,3 +180,15 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 [52. N皇后 II](https://leetcode-cn.com/problems/n-queens-ii/)
 
 [797. 所有可能的路径](https://leetcode-cn.com/problems/all-paths-from-source-to-target/) 构图类dfs
+
+## dfs
+
+## 分析
+
+## 题目
+
+[211. 添加与搜索单词 - 数据结构设计](https://leetcode-cn.com/problems/design-add-and-search-words-data-structure/submissions/) 字典树的dfs，值得注意的是，字典树中顺着查也是dfs
+
+[987. 二叉树的垂序遍历] (https://leetcode-cn.com/problems/vertical-order-traversal-of-a-binary-tree/) 多条件排序用优先队列
+
+[1766. 互质树](https://leetcode-cn.com/problems/tree-of-coprimes/) 如何计算互质是重点，以及数据过多，先存储互质数
