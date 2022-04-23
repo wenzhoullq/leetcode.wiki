@@ -1,12 +1,12 @@
 # 关键词
 
-最少；多个状态（相同步数不同状态时不一样的）
+最少；最多；多个状态（相同步数不同状态时不一样的）
 
 ## 无多状态BFS
 
 ## 分析
 
-最为简单的BFS
+最为简单的BFS，但是需要注意的是，最多和最少的思路不一样，最多是终点出发探索所有的可能的出发点；最少是出发点最早发现可能的终点
 
 ## 题目
 
@@ -26,6 +26,7 @@
 
 [1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
 
+[1162. 地图分析](https://leetcode-cn.com/problems/as-far-from-land-as-possible/) 多源BFS是最多
 ## 多状态BFS
 
 ## 分析
