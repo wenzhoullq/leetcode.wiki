@@ -1,7 +1,7 @@
 # 重要审题点
 * 数组长度
 
-给予的**数组的长度<=30**即可用回溯（最为重要）
+给予的**数组的长度<=30**即可用回溯（最为重要）,针对的是非全排列；如果是全排列的话，那么length<=10，但是如果是记忆化DFS可以放阔数组条件到30.
 
 * 不可出现重复
 
@@ -196,3 +196,4 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 [987. 二叉树的垂序遍历] (https://leetcode-cn.com/problems/vertical-order-traversal-of-a-binary-tree/) 多条件排序用优先队列
 
 [1766. 互质树](https://leetcode-cn.com/problems/tree-of-coprimes/) 如何计算互质是重点，以及数据过多，先存储互质数
+
