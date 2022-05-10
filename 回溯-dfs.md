@@ -105,7 +105,7 @@ direct回溯最主要在于对四个方向回溯
 
 [212. 单词搜索 II](https://leetcode-cn.com/problems/word-search-ii/)
 
-### 最值性回溯
+### 求最大数量
 
 ### 模板
 ```java
@@ -143,7 +143,37 @@ direct回溯最主要在于对四个方向回溯
 
 [1219. 黄金矿工](https://leetcode-cn.com/problems/path-with-maximum-gold/)
 
+### 求最大长度
 
+### 模板
+```java
+    class Solution {
+    int leny,lenx;
+    int[][] coach;
+    public int main() {
+        leny=matrix.length;
+        lenx=matrix[0].length;
+        int ans=0;
+        for(int i=0;i<leny;i++){
+            for(int j=0;j<lenx;j++){
+                ans=Math.max(ans,dfs(i,j,-1));
+            }
+        }
+        return ans;
+    }
+    int dfs(int y,int x){
+        if(y<0||y==leny||x<0||x==lenx) return 0;
+        int sum=0;
+        sum=Math.max(dfs(y+1,x)+1,sum);//长度型的精髓在于这个+1
+        sum=Math.max(dfs(y-1,x)+1,sum);
+        sum=Math.max(dfs(y,x+1)+1,sum);
+        sum=Math.max(dfs(y,x-1)+1,sum);
+        coach[y][x]=sum;
+        return sum;
+    }
+}
+```
+### 题目
 
 ## 非direct回溯
 
