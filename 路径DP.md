@@ -13,7 +13,7 @@
 
 [64. 最小路径和](https://leetcode.cn/problems/minimum-path-sum/submissions/)
 
-[]()
+[1301. 最大得分的路径数目](https://leetcode.cn/problems/number-of-paths-with-max-score/) 其实这是道简单题，不存在着资源消耗的说法，每次更新dp的时候更新f即可
 
 ## 向下行走路径
 
@@ -27,3 +27,17 @@
 
 []()
 []()
+
+## 记忆化dfs/资源消耗型
+
+## 分析
+
+指的是既可以用记忆化dfs又可以用dp的题,其中分为资源消耗型，资源消耗可以是显性已经告知的资源，也可能是运行中形成的约束
+
+## 题目
+
+[576. 出界的路径数](https://leetcode.cn/problems/out-of-boundary-paths/)
+
+[1575. 统计所有可行路径](https://leetcode.cn/problems/count-all-possible-routes/)
+
+[2267. 检查是否有合法括号字符串路径](https://leetcode.cn/problems/check-if-there-is-a-valid-parentheses-string-path/)
