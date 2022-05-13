@@ -39,6 +39,8 @@
  
 [576. 出界的路径数](https://leetcode.cn/problems/out-of-boundary-paths/)
 
+[638. 大礼包](https://leetcode.cn/problems/shopping-offers/) 全是自买和全是礼包之间的抉择
+
 [1575. 统计所有可行路径](https://leetcode.cn/problems/count-all-possible-routes/) 
 
 ## 存在型 
