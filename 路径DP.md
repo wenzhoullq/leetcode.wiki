@@ -25,7 +25,7 @@
 
 [1289. 下降路径最小和  II](https://leetcode.cn/problems/minimum-falling-path-sum-ii/)
 
-[]()
+[119. 杨辉三角 II](https://leetcode.cn/problems/pascals-triangle-ii/submissions/)
 []()
 
 ## 记忆化dfs/资源消耗型
