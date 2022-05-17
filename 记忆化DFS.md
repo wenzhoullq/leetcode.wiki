@@ -71,6 +71,8 @@
 
 [329. 矩阵中的最长递增路径](https://leetcode.cn/problems/longest-increasing-path-in-a-matrix/submissions/)
 
+[1387. 将整数按权重排序](https://leetcode.cn/problems/sort-integers-by-the-power-value/submissions/)
+
 ## 字符串型
 
 ## 题目
