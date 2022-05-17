@@ -2,43 +2,40 @@
 
 因为记忆化DFS比较重要，因此将其从dfs回溯单独拿出来写；它通过建立一个coach数组来记忆化存储，减少回溯的次数，降低时间复杂度;值得注意的是，这种记忆化的coach是只在乎后续内容，**至于前面的内容如何是不会加入到coach中的，并且前面的内容不会影响后续dfs**，因此在dfs的过程中，很多都是**空值(如0,new )**去当参数。
 
-重要点在于coach的构造，可能涉及压缩算法，可能涉及字符串的拼接，可能涉及三维，以及dfs的类型的判断，是长度型，存在型还是数量型，**其中coach和dfs是一个类型的,而dfs和主函数是一个类型**；
+重要点在于coach的构造，可能涉及压缩算法，可能涉及字符串的拼接，可能涉及三维(三维主要和dp的类型有关)，以及dfs的类型的判断，是长度型，存在型还是数量型，**其中coach和dfs是一个类型的,而dfs和主函数是一个类型**；
 
+dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且存在三个dfs会超时，因此需要化作动态规划的形式或则将一个dfs()优化掉
+
+## 分类
+
+题目可以从两个角度进行分类，一个是从返回值的类型来分类，另一种是从dp的种类来分类
 
 ## 数量型 
 
 ## 模板
 ```java
-    int[][] coach;
-    int length;
-    public int main() {
-        coach=new int[][];
-        for(int[] temp:coach) Arrays.fill(temp,-1);
-        return dfs(fuel,start);
-    }
     int dfs(){
-        if(下标不符合) return 0;
-        if(coach[][]!=-1) {
-            return coach[][];
-        }
-        if(满足条件){
-          coach[][]=1;
-          return 1;
-        }
+        //如果coach被访问过，返回访问值
+        //如果到边缘，边缘处理,对于费用型，return 0,对于方案数型 return 1或其他
         int sum=0;
-        for(int i=0;i<4;i++){
-            sum=sum+dfs(fuel-temp,i);
-        }
-        coach[][]=sum;
+        for(int i=index,i<len;i++)
+        sum+=dfs();//
+        //coach赋值
         return sum;
     }
 ```
 
 ## 题目
  
-[576. 出界的路径数](https://leetcode.cn/problems/out-of-boundary-paths/)
+* 费用型
 
 [638. 大礼包](https://leetcode.cn/problems/shopping-offers/) 全是自买和全是礼包之间的抉择
+
+* 方案数型
+
+[576. 出界的路径数](https://leetcode.cn/problems/out-of-boundary-paths/)
+
+[1444. 切披萨的方案数](https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/)
 
 [1575. 统计所有可行路径](https://leetcode.cn/problems/count-all-possible-routes/) 
 
@@ -73,14 +70,34 @@
 
 [1387. 将整数按权重排序](https://leetcode.cn/problems/sort-integers-by-the-power-value/submissions/)
 
+[1553. 吃掉 N 个橘子的最少天数](https://leetcode.cn/problems/minimum-number-of-days-to-eat-n-oranges/) 这题非常坑，第一个坑是如果按照模板来，**空间复杂度会超时**，因此需要简化dfs(n-1)+1部分，而这个简化是含有贪心思想；第二个坑是int[]的长度范围，需要用HashMap替代
+
 ## 字符串型
 
 ## 题目
 
 [140. 单词拆分 II](https://leetcode.cn/problems/word-break-ii/)
 
-## 构造树
+## 三个dfs会超时
+
+要么想办法优化掉一个dfs，要么用dp
 
 ## 题目
 
-[894. 所有可能的满二叉树](https://leetcode.cn/problems/all-possible-full-binary-trees/submissions/) 难点在于构造树，根据题目要求，节点的选择比较值得思考
+[1553. 吃掉 N 个橘子的最少天数](https://leetcode.cn/problems/minimum-number-of-days-to-eat-n-oranges/) 
+
+[面试题 08.01. 三步问题](https://leetcode.cn/problems/three-steps-problem-lcci/)
+
+## 区间dp
+
+区间DP分为1维区间和2维区间,但是coach都是三维的
+
+## 题目
+
+[241. 为运算表达式设计优先级](https://leetcode.cn/problems/different-ways-to-add-parentheses/) 用list代替第三维
+
+[894. 所有可能的满二叉树](https://leetcode.cn/problems/all-possible-full-binary-trees/submissions/) 树状区间DP
+
+[1444. 切披萨的方案数](https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/)(表面上是二维，实质上还是一维)
+
+[面试题 08.14. 布尔运算](https://leetcode.cn/problems/boolean-evaluation-lcci/)
