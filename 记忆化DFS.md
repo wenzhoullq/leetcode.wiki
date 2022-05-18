@@ -98,9 +98,11 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 ## 区间dp
 
-区间DP分为1维区间和2维区间,但是coach都是三维的
+区间DP分为1维区间和2维区间,但是coach往往是三维的;另外一种是取后对原排列有影响的，此时又是另一种构建方法
 
 ## 题目
+
+* 取后无影响
 
 [241. 为运算表达式设计优先级](https://leetcode.cn/problems/different-ways-to-add-parentheses/) 用list代替第三维
 
@@ -109,3 +111,11 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 [1444. 切披萨的方案数](https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/)(表面上是二维，实质上还是一维)
 
 [面试题 08.14. 布尔运算](https://leetcode.cn/problems/boolean-evaluation-lcci/)
+
+* 取后有影响
+
+[546. 移除盒子](https://leetcode.cn/problems/remove-boxes/) 这种是一系列题目，都是连成排的，并且取后有影响的，因此第三位是j后面有多少个相同的，还有个点是k和r的变化与coach的关系
+
+[312. 戳气球](https://leetcode.cn/problems/burst-balloons/submissions/) 戳气球的构造方法比较有意思，因为戳后有影响，它不是自底向上一个个戳的，而是自底向上一个个添加的
+
+[]()
