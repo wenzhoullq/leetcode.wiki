@@ -98,7 +98,21 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 ## 区间dp
 
-区间DP分为1维区间和2维区间,但是coach往往是三维的;另外一种是取后对原排列有影响的，此时又是另一种构建方法
+区间DP分为1维区间和2维区间;另外一种是取后对原排列有影响的，此时又是另一种构建方法
+
+## 模板
+```java
+    int dfs(int left,int right){
+        //如果coach被访问过，返回访问值
+        //如果到边缘，边缘处理
+        int sum=0;
+        for(int i=left,i<=right;i++){
+         sum=Math.max(sum,nums[i]+dfs(left,i-1)+dfs(i+1,right));
+     }
+        //coach赋值
+        return sum;
+    }
+```
 
 ## 题目
 
@@ -106,16 +120,21 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 [241. 为运算表达式设计优先级](https://leetcode.cn/problems/different-ways-to-add-parentheses/) 用list代替第三维
 
+[486. 预测赢家](https://leetcode.cn/problems/predict-the-winner/) 跟首尾取牌的某题有点像，但是是两个人，因此用区间DP,并且同2267，采用的是相对分数
+
+[877. 石子游戏](https://leetcode.cn/problems/stone-game/) 同486
+
 [894. 所有可能的满二叉树](https://leetcode.cn/problems/all-possible-full-binary-trees/submissions/) 树状区间DP
 
 [1444. 切披萨的方案数](https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/)(表面上是二维，实质上还是一维)
 
 [面试题 08.14. 布尔运算](https://leetcode.cn/problems/boolean-evaluation-lcci/)
 
-* 取后有影响
 
-[546. 移除盒子](https://leetcode.cn/problems/remove-boxes/) 这种是一系列题目，都是连成排的，并且取后有影响的，因此第三位是j后面有多少个相同的，还有个点是k和r的变化与coach的关系
+* 取后有影响
 
 [312. 戳气球](https://leetcode.cn/problems/burst-balloons/submissions/) 戳气球的构造方法比较有意思，因为戳后有影响，它不是自底向上一个个戳的，而是自底向上一个个添加的
 
-[]()
+[546. 移除盒子](https://leetcode.cn/problems/remove-boxes/) 这种是一系列题目，都是连成排的，并且取后有影响的，因此第三位是j后面有多少个相同的，还有个点是k和r的变化与coach的关系
+
+[664. 奇怪的打印机](https://leetcode.cn/problems/strange-printer/) 同546，需要思考的一点是，改变颜色跟直接消除是等价的
