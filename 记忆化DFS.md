@@ -120,7 +120,7 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 [241. 为运算表达式设计优先级](https://leetcode.cn/problems/different-ways-to-add-parentheses/) 用list代替第三维
 
-[486. 预测赢家](https://leetcode.cn/problems/predict-the-winner/) 跟首尾取牌的某题有点像，但是是两个人，因此用区间DP,并且同2267，采用的是相对分数
+[486. 预测赢家](https://leetcode.cn/problems/predict-the-winner/) 跟首尾取牌的某题有点像，但是是两个人的取值，并且**只能取首尾**（如果不是限定取首尾则是全排列），因此用区间DP,并且同2267，采用的是相对分数
 
 [877. 石子游戏](https://leetcode.cn/problems/stone-game/) 同486
 
