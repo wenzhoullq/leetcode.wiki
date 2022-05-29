@@ -64,43 +64,39 @@
 
 [778. 水位上升的泳池中游泳](https://leetcode-cn.com/problems/swim-in-rising-water/)
 
-## Dijkstra
+## 带权的最小路径 (spfa)
 
-当lenthy和lenthx的长度较大，如1e5时，并且存在着第三个状况，考虑使用Dijkstra；
-
-Dijkstra的本质是一个优先队列记录坐标来满足贪心，dj的贪心只能记录**一个值**，如果存在两个值，那么不是dj；
-
-用dp记录值，每次取都是取dp最小值,这样保证达到目标后是最小值。
-
-DJ算法改模板的两行代码即可
+改一行代码即可，经典模板,适合单源
 
 ## 模板
 ```java
  int leny=grid.length,lenx=grid[0].length;
         int[][] direct={{0,1},{0,-1},{1,0},{-1,0}},
         dp=new int[leny][lenx];
-        dp[0][0]=grid[0][0];//这里是修改点
-        boolean[][] visit=new boolean[leny][lenx];
+        for(int i=0;i<leny;i++) Arrays.fill(dp[i],Integer.MAX_VALUE);
+        dp[0][0]=0;
         Queue<int[]> q=new PriorityQueue<>((a,b)->dp[a[0]][a[1]]-dp[b[0]][b[1]]);
         q.add(new int[]{0,0});
         while(!q.isEmpty()){
             int[] temp=q.poll();
             int y=temp[0],x=temp[1];
-            if(y==leny-1&&x==lenx-1) return dp[y][x];
             for(int[] dir:direct){
                 int yy=y+dir[0],xx=x+dir[1];
-                if(yy<0||yy==leny||xx<0||xx==lenx||visit[yy][xx]) continue;
-                visit[yy][xx]=true;//因为贪心的缘故，第一次访问的必定是最小值，所以直接设置为true即可
-                dp[yy][xx]=;//dj算法的核心在于这里，dp的计算是关键
+                if(yy<0||yy==leny||xx<0||xx==lenx) continue;
+                int t=Math.max(dp[y][x],);//改这里即可
+                if(t>=dp[yy][xx]) continue;
+                dp[yy][xx]=t;
                 q.add(new int[]{yy,xx});
             }
         }
-        return 0;
+        return dp[leny-1][lenx-1];
 ```
 
 ## 题目
 
 [778. 水位上升的泳池中游泳](https://leetcode.cn/problems/swim-in-rising-water/)
+
+[1631. 最小体力消耗路径](https://leetcode.cn/problems/path-with-minimum-effort/)
 
 [6081. 到达角落需要移除障碍物的最小数目](https://leetcode.cn/problems/minimum-obstacle-removal-to-reach-corner/)
 
