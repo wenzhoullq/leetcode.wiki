@@ -28,6 +28,12 @@
 
 [429. N 叉树的层序遍历](https://leetcode-cn.com/problems/n-ary-tree-level-order-traversal/)
 
+[449. 序列化和反序列化二叉搜索树](https://leetcode.cn/problems/serialize-and-deserialize-bst/)
+
+[513. 找树左下角的值](https://leetcode.cn/problems/find-bottom-left-tree-value/)
+
+[515. 在每个树行中找最大值](https://leetcode.cn/problems/find-largest-value-in-each-tree-row/)
+
 [1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
 
 ## 拓扑排序
@@ -54,6 +60,8 @@
 [297. 二叉树的序列化与反序列化](https://leetcode-cn.com/problems/serialize-and-deserialize-binary-tree/)
 
 [397. 整数替换](https://leetcode-cn.com/problems/integer-replacement/)
+
+[433. 最小基因变化](https://leetcode.cn/problems/minimum-genetic-mutation/)
 
 [690. 员工的重要性](https://leetcode-cn.com/problems/employee-importance/)
  
