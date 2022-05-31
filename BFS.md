@@ -1,6 +1,33 @@
+## 树的BFS
+
+最简单的BFS
+
+## 题目
+
+[101. 对称二叉树](https://leetcode.cn/problems/symmetric-tree/)
+
+[102. 二叉树的层序遍历](https://leetcode.cn/problems/binary-tree-level-order-traversal/)
+
+[103. 二叉树的锯齿形层序遍历](https://leetcode.cn/problems/binary-tree-zigzag-level-order-traversal/)
+
+[104. 二叉树的最大深度](https://leetcode.cn/problems/maximum-depth-of-binary-tree/)
+
+[107. 二叉树的层序遍历 II](https://leetcode.cn/problems/binary-tree-level-order-traversal-ii/)
+
+[116. 填充每个节点的下一个右侧节点指针](https://leetcode.cn/problems/populating-next-right-pointers-in-each-node/)
+
+[117. 填充每个节点的下一个右侧节点指针 II](https://leetcode.cn/problems/populating-next-right-pointers-in-each-node-ii/)
+
+## 
+
+## 题目
+
+[126. 单词接龙 II](https://leetcode.cn/problems/word-ladder-ii/)
+
+
 # 关键词
 
-最少；最多；多个状态（相同步数不同状态时不一样的）
+最少；最多
 
 ## 无多状态BFS
 
