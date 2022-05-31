@@ -18,24 +18,36 @@
 
 [117. 填充每个节点的下一个右侧节点指针 II](https://leetcode.cn/problems/populating-next-right-pointers-in-each-node-ii/)
 
-## 
+[199. 二叉树的右视图](https://leetcode.cn/problems/binary-tree-right-side-view/)
+
+[226. 翻转二叉树](https://leetcode.cn/problems/invert-binary-tree/)
+
+[297. 二叉树的序列化与反序列化](https://leetcode.cn/problems/serialize-and-deserialize-binary-tree/)
+
+[404. 左叶子之和](https://leetcode.cn/problems/sum-of-left-leaves/)
+
+[429. N 叉树的层序遍历](https://leetcode-cn.com/problems/n-ary-tree-level-order-traversal/)
+
+[1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
+
+## 拓扑排序
+
+入度问题
 
 ## 题目
 
-[126. 单词接龙 II](https://leetcode.cn/problems/word-ladder-ii/)
+[207. 课程表](https://leetcode.cn/problems/course-schedule/)
 
-
-# 关键词
-
-最少；最多
+[210. 课程表 II](https://leetcode.cn/problems/course-schedule-ii/)
 
 ## 无多状态BFS
-
-## 分析
 
 最为简单的BFS，但是需要注意的是，最多和最少的思路不一样，最多是终点出发探索所有的可能的出发点；最少是出发点最早发现可能的终点
 
 ## 题目
+
+
+[126. 单词接龙 II](https://leetcode.cn/problems/word-ladder-ii/)
 
 [127. 单词接龙](https://leetcode-cn.com/problems/word-ladder/)
 
@@ -43,15 +55,13 @@
 
 [397. 整数替换](https://leetcode-cn.com/problems/integer-replacement/)
 
-[429. N 叉树的层序遍历](https://leetcode-cn.com/problems/n-ary-tree-level-order-traversal/)
-
 [690. 员工的重要性](https://leetcode-cn.com/problems/employee-importance/)
  
 [773. 滑动谜题](https://leetcode-cn.com/problems/sliding-puzzle/)
 
 [1036. 逃离大迷宫](https://leetcode-cn.com/problems/escape-a-large-maze/)//值得注意的是，因为区域过大，不能使用visit[][]，需要使用hash算法的HashSet来替代，然后通过访问的格子数来确定是否被封锁
 
-[1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
+
 
 ## 多状态BFS
 
@@ -91,9 +101,11 @@
 
 [778. 水位上升的泳池中游泳](https://leetcode-cn.com/problems/swim-in-rising-water/)
 
+## Dijkstra（优先队列）
+
 ## 带权的最小路径 (spfa)
 
-改一行代码即可，经典模板,适合单源
+改一行代码即可，经典模板,适合单源并且是坐标（0，0）到（m-1,n-1）的最小权重路径和
 
 ## 模板
 ```java
@@ -126,6 +138,16 @@
 [1631. 最小体力消耗路径](https://leetcode.cn/problems/path-with-minimum-effort/)
 
 [6081. 到达角落需要移除障碍物的最小数目](https://leetcode.cn/problems/minimum-obstacle-removal-to-reach-corner/)
+
+## 
+
+优先队列，每个节点只能浇一次，并且只能由最小值进行浇灌
+
+## 题目
+
+[407. 接雨水 II](https://leetcode.cn/problems/trapping-rain-water-ii/)
+
+
 
 ## 构图+BFS
 
