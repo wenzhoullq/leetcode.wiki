@@ -34,6 +34,8 @@
 
 [515. 在每个树行中找最大值](https://leetcode.cn/problems/find-largest-value-in-each-tree-row/)
 
+[623. 在二叉树中增加一行](https://leetcode.cn/problems/add-one-row-to-tree/)
+
 [1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
 
 ## 拓扑排序
