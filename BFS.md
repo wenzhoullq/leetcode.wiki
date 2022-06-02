@@ -1,4 +1,56 @@
-## 树的BFS
+## 模板
+* 模板一
+
+```java
+        List<Integer> ans=new ArrayList<>();
+        Queue<TreeNode> q=new LinkedList<>();
+        if(root!=null) q.add(root);
+        while(!q.isEmpty()){
+            int size=q.size();
+            int max=Integer.MIN_VALUE;
+            for(int i=0;i<size;i++){
+                TreeNode temp=q.poll();
+                if(max<temp.val) max=temp.val;
+                if(temp.left!=null) q.add(temp.left);
+                if(temp.right!=null) q.add(temp.right);
+            }
+            ans.add(max);
+        }
+        return ans;
+
+```
+* 模板二
+
+```java
+int bfs(int starty,int startx,int target){
+        if(matrix[starty][startx]==target) return 0;
+        Queue<int[]> q=new LinkedList<>();
+        boolean[][] visit=new boolean[leny][lenx];
+        q.add(new int[]{starty,startx});
+        visit[starty][startx]=true;
+        int ans=0;
+        while(!q.isEmpty()){
+            int size=q.size();
+            for(int i=0;i<size;i++){
+                int[] temp=q.poll();
+                int y=temp[0],x=temp[1];
+                for(int[] dir:direct){
+                    int yy=y+dir[0],xx=x+dir[1];
+                    if(yy<0||xx<0||yy==leny||xx==lenx||visit[yy][xx]||matrix[yy][xx]==0) continue;
+                    visit[yy][xx]=true;
+                    if(matrix[yy][xx]==target) return ans+1;
+                    q.add(new int[]{yy,xx});
+                }
+            }
+            ans++;
+        }
+        return -1;
+    }
+```
+## 分析
+模板一适合于**树的层次遍历**，模板二适合于**图的遍历**，并且模板二因为枝剪，**它的时间复杂度远低于模板一**
+
+## 树的层次遍历
 
 最简单的BFS
 
@@ -35,6 +87,8 @@
 [515. 在每个树行中找最大值](https://leetcode.cn/problems/find-largest-value-in-each-tree-row/)
 
 [623. 在二叉树中增加一行](https://leetcode.cn/problems/add-one-row-to-tree/)
+
+[637. 二叉树的层平均值](https://leetcode.cn/problems/average-of-levels-in-binary-tree/)
 
 [1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
 
@@ -101,13 +155,15 @@
 
 [1765. 地图中的最高点](https://leetcode-cn.com/problems/map-of-highest-peak/)
 
-## BFS+XX
+## XX+BFS
 
 ## 分析
 
-考察两个以上的知识点，BFS+别的知识点
+xx是别的算法，BFS是用来找那个最小路径
 
 ## 题目
+
+[675. 为高尔夫比赛砍树](https://leetcode.cn/problems/cut-off-trees-for-golf-event/)
 
 [778. 水位上升的泳池中游泳](https://leetcode-cn.com/problems/swim-in-rising-water/)
 
