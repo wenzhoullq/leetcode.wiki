@@ -52,7 +52,9 @@
             ans.add();
             return ;
         } 
+        temp.add();
         dfs(index+1,temp);//加入本次index所对应的值
+        temp.remove(temp.size()-1);
         dfs(index+1,temp);//不加入本次index所对应的值
 ```
 ## 分析 
