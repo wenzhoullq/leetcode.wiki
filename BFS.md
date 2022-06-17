@@ -207,16 +207,6 @@ xx是别的算法，BFS是用来找那个最小路径
 
 [6081. 到达角落需要移除障碍物的最小数目](https://leetcode.cn/problems/minimum-obstacle-removal-to-reach-corner/)
 
-## 
-
-优先队列，每个节点只能浇一次，并且只能由最小值进行浇灌
-
-## 题目
-
-[407. 接雨水 II](https://leetcode.cn/problems/trapping-rain-water-ii/)
-
-
-
 ## 构图+BFS
 
 ## 分析
