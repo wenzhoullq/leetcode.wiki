@@ -211,7 +211,7 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 
 [面试题 08.12. 八皇后](https://leetcode-cn.com/problems/eight-queens-lcci/)
 
-[51. N 皇后](https://leetcode-cn.com/problems/n-queens/)
+[51. N 皇后](https://leetcode-cn.com/problems/n-queens/) 对于八皇后而言，可以简化这个模板，降低递归次数
 
 [52. N皇后 II](https://leetcode-cn.com/problems/n-queens-ii/)
 
