@@ -18,7 +18,7 @@
             ans.add(new LinkedList(temp));
             return ;
         }
-        for(int i=start;i<candidates.length;i++){
+        for(int i=start;i<candidates.length;i++){// 如果 i=0的话则是全排列回溯
             if(target-candidates[i]<0) return ;
             temp.add(candidates[i]);
             flashback(i,target-candidates[i]);
@@ -37,6 +37,10 @@
 [17. 电话号码的字母组合](https://leetcode-cn.com/problems/letter-combinations-of-a-phone-number/)
 
 [39. 组合总和](https://leetcode-cn.com/problems/combination-sum/)
+
+[77. 组合](https://leetcode.cn/problems/combinations/)
+
+[78. 子集](https://leetcode.cn/problems/subsets/)
 
 [131. 分割回文串](https://leetcode-cn.com/problems/palindrome-partitioning/)
 
@@ -104,6 +108,8 @@ direct回溯最主要在于对四个方向回溯
 存在性dfs是**boolean**,甚至还可以剪枝
 
 ### 题目
+
+[79. 单词搜索](https://leetcode.cn/problems/word-search/)
 
 [212. 单词搜索 II](https://leetcode-cn.com/problems/word-search-ii/)
 
