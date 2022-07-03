@@ -39,6 +39,8 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 [1575. 统计所有可行路径](https://leetcode.cn/problems/count-all-possible-routes/) 
 
+[6110. 网格图中递增路径的数目](https://leetcode.cn/problems/number-of-increasing-paths-in-a-grid/)
+
 ## 存在型 
 
 ## 题目
