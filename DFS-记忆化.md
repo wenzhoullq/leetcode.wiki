@@ -16,12 +16,14 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 ```java
     int dfs(){
         //如果coach被访问过，返回访问值
-        //如果到边缘，边缘处理,对于费用型，return 0,对于方案数型 return 1或其他
         int sum=0;
-        for(int i=index,i<len;i++)
-        sum+=dfs();//
-        //coach赋值
-        return sum;
+        for(int i=index,i<len;i++){
+          //如果到边缘，边缘处理,对于费用型，return 0,对于方案数型 return 1或其他
+          dp[i]+=dfs();
+          
+}
+        dp[i]+=1;//对于费用型，不用+1;方案形，+1
+        return dp[i];
     }
 ```
 
