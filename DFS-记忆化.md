@@ -70,8 +70,6 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 ## 题目
 
-[300. 最长递增子序列](https://leetcode.cn/problems/longest-increasing-subsequence/)
-
 [397. 整数替换](https://leetcode.cn/problems/integer-replacement/)
 
 [329. 矩阵中的最长递增路径](https://leetcode.cn/problems/longest-increasing-path-in-a-matrix/submissions/)
@@ -79,6 +77,12 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 [1387. 将整数按权重排序](https://leetcode.cn/problems/sort-integers-by-the-power-value/submissions/)
 
 [1553. 吃掉 N 个橘子的最少天数](https://leetcode.cn/problems/minimum-number-of-days-to-eat-n-oranges/) 这题非常坑，第一个坑是如果按照模板来，**空间复杂度会超时**，因此需要简化dfs(n-1)+1部分，而这个简化是含有贪心思想；第二个坑是int[]的长度范围，需要用HashMap替代
+
+* lis(最长上市子序列)
+
+[300. 最长递增子序列](https://leetcode.cn/problems/longest-increasing-subsequence/)//lis可以用这个模板来做
+
+[1626. 无矛盾的最佳球队](https://leetcode.cn/problems/best-team-with-no-conflicts/)
 
 ## 字符串型
 
