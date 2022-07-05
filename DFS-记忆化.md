@@ -60,7 +60,7 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
     int dfs(int index){
         //如果coach被访问过，返回访问值
         //如果到边缘，边缘处理
-        int sum=0;
+        int sum=1;
         for(int i=index,i<len;i++)
         sum=Math.max(dfs()+1,sum);//长度型的精髓在于这个+1
         //coach赋值
@@ -69,6 +69,8 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 ```
 
 ## 题目
+
+[300. 最长递增子序列](https://leetcode.cn/problems/longest-increasing-subsequence/)
 
 [397. 整数替换](https://leetcode.cn/problems/integer-replacement/)
 
