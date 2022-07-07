@@ -85,3 +85,22 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 [121. 买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/)
 
 [122. 买卖股票的最佳时机 II](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/)
+
+## 最大子串和(Kadane算法)
+
+kadane算法是求最大的连续子串，
+
+## 模板
+```
+     dp[i]=max(dp[i-1]+nums[i-1],nums[i-1]);
+
+```
+## 题目
+
+[53. 最大子序和](https://leetcode.cn/problems/maximum-subarray)
+
+[152. 乘积最大子数组](https://leetcode.cn/problems/maximum-product-subarray) 还得维护一个最小值
+
+[918. 环形子数组的最大和](https://leetcode.cn/problems/maximum-sum-circular-subarray/) 针对环形的最大子串，还得求一个最小的和，
+
+[1186. 删除一次得到子数组最大和](https://leetcode.cn/problems/maximum-subarray-sum-with-one-deletion/) 维护一个删除1次的数组
