@@ -67,8 +67,10 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 [面试题 17.08. 马戏团人塔](https://leetcode.cn/problems/circus-tower-lcci/)
 
 
-## 股票问题
-股票问题是依赖于dp_O(1)**且依赖于dp[i-1]**,因此甚至可以将空间复杂度优化到O(1)
+## 股票问题(状态机)
+状态机问题是依赖于dp_O(1)**且依赖于dp[i-1]**,因此甚至可以将空间复杂度优化到O(1)
+
+在股票问题中，如果没有买卖次数的话，那么dp就是第i-1的持仓和空仓状态，但是如果有买卖次数的话，dp状态分为 第N次买和第N次卖
 
 ## 模板
 ```java
@@ -86,6 +88,7 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 
 [122. 买卖股票的最佳时机 II](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/)
 
+[123. 买卖股票的最佳时机 III](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iii/)
 ## 最大子串和(Kadane算法)
 
 kadane算法是求最大的连续子串，
