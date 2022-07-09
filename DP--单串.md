@@ -91,7 +91,7 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 [123. 买卖股票的最佳时机 III](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iii/)
 ## 最大子串和(Kadane算法)
 
-kadane算法是求最大的连续子串，
+kadane算法是求最大的连续子串，因为依赖的是dp[i-1]，所以空间压缩到常量
 
 ## 模板
 ```
@@ -107,3 +107,7 @@ kadane算法是求最大的连续子串，
 [918. 环形子数组的最大和](https://leetcode.cn/problems/maximum-sum-circular-subarray/) 针对环形的最大子串，还得求一个最小的和，
 
 [1186. 删除一次得到子数组最大和](https://leetcode.cn/problems/maximum-subarray-sum-with-one-deletion/) 维护一个删除1次的数组
+
+[1191. K 次串联后最大子数组之和](https://leetcode.cn/problems/k-concatenation-maximum-sum/) 分类讨论
+
+[面试题 17.24. 最大子矩阵](https://leetcode.cn/problems/max-submatrix-lcci/) 压缩到一维后是kadane
