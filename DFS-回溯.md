@@ -233,6 +233,35 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 
 [797. 所有可能的路径](https://leetcode-cn.com/problems/all-paths-from-source-to-target/) 构图类dfs
 
+## 匹配性dfs
+
+与其他回溯不同的是，**它是通过i和j确定截取部分而不是一个个添加判断是否匹配**。
+
+## 模板
+
+```java
+    void dfs(int index){
+        if(index==len()) {
+            ans.add(new LinkedList<String>(temp));
+            return ;
+        }
+        for(int i=index;i<len;i++){
+            String str=s.substring(index,i+1);
+            if(判断是否满足题意) continue;
+            temp.add(str);
+            backtrack(i+1);
+            temp.removeLast();
+        }
+    }
+```
+## 题目
+
+[131. 分割回文串](https://leetcode.cn/problems/palindrome-partitioning/)
+
+[139. 单词拆分](https://leetcode.cn/problems/word-break/)
+
+[140. 单词拆分 II](https://leetcode.cn/problems/word-break-ii/)
+
 ## dfs
 
 ## 分析
