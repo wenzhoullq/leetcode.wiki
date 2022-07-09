@@ -185,6 +185,14 @@ direct回溯最主要在于对四个方向回溯
 ```
 ### 题目
 
+
+### 其他
+没有很好的归给，于是放到其他里
+
+### 题目
+
+[130. 被围绕的区域](https://leetcode.cn/problems/surrounded-regions/)
+
 ## 非direct回溯
 
 ```java
