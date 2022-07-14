@@ -67,10 +67,13 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 [面试题 17.08. 马戏团人塔](https://leetcode.cn/problems/circus-tower-lcci/)
 
 
-## 股票问题(状态机)
+## 状态机
+
 状态机问题是依赖于dp_O(1)**且依赖于dp[i-1]**,因此甚至可以将空间复杂度优化到O(1)
 
 在股票问题中，如果没有买卖次数的话，那么dp就是第i-1的持仓和空仓状态，但是如果有买卖次数的话，dp状态分为 第N次买和第N次卖
+
+打家劫舍也同理，分为打了和没打，只是依赖的可能是dp[i-2]
 
 ## 模板
 ```java
@@ -84,11 +87,24 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 
 ## 题目
 
+* 股票问题
+
 [121. 买卖股票的最佳时机](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock/)
 
 [122. 买卖股票的最佳时机 II](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-ii/)
 
 [123. 买卖股票的最佳时机 III](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iii/)
+
+* 打家劫舍
+
+[198. 打家劫舍](https://leetcode.cn/problems/house-robber/)
+
+[213. 打家劫舍 II](https://leetcode.cn/problems/house-robber-ii/) 分为第一个打了和第一个没打
+
+[740. 删除并获得点数](https://leetcode.cn/problems/delete-and-earn/) 构造处理一下成打家劫舍系列
+
+[面试题 17.16. 按摩师](https://leetcode.cn/problems/the-masseuse-lcci/)
+
 ## 最大子串和(Kadane算法)
 
 kadane算法是求最大的连续子串，因为依赖的是dp[i-1]，所以空间压缩到常量
@@ -111,3 +127,5 @@ kadane算法是求最大的连续子串，因为依赖的是dp[i-1]，所以空�
 [1191. K 次串联后最大子数组之和](https://leetcode.cn/problems/k-concatenation-maximum-sum/) 分类讨论
 
 [面试题 17.24. 最大子矩阵](https://leetcode.cn/problems/max-submatrix-lcci/) 压缩到一维后是kadane
+
+
