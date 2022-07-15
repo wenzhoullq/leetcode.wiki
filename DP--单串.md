@@ -120,7 +120,9 @@ kadane算法是求最大的连续子串，因为依赖的是dp[i-1]，所以空�
 
 [152. 乘积最大子数组](https://leetcode.cn/problems/maximum-product-subarray) 还得维护一个最小值
 
-[918. 环形子数组的最大和](https://leetcode.cn/problems/maximum-sum-circular-subarray/) 针对环形的最大子串，还得求一个最小的和，
+[918. 环形子数组的最大和](https://leetcode.cn/problems/maximum-sum-circular-subarray/) 针对环形的最大子串，还得求一个最小的和
+
+[978. 最长湍流子数组](https://leetcode.cn/problems/longest-turbulent-subarray/)
 
 [1186. 删除一次得到子数组最大和](https://leetcode.cn/problems/maximum-subarray-sum-with-one-deletion/) 维护一个删除1次的数组
 
@@ -128,4 +130,16 @@ kadane算法是求最大的连续子串，因为依赖的是dp[i-1]，所以空�
 
 [面试题 17.24. 最大子矩阵](https://leetcode.cn/problems/max-submatrix-lcci/) 压缩到一维后是kadane
 
+## 其他
 
+也是依赖于dp_O(1),但是不太方便分类,就归到一起
+
+## 题目
+
+[91. 解码方法](https://leetcode.cn/problems/decode-ways/)
+
+[338. 比特位计数](https://leetcode.cn/problems/counting-bits/)
+
+# dp_O(n)
+
+##
