@@ -50,6 +50,8 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 
 [354. 俄罗斯套娃信封问题](https://leetcode.cn/problems/russian-doll-envelopes/)
 
+[435. 无重叠区间](https://leetcode.cn/problems/non-overlapping-intervals/)穿了衣服的lis,但是由于时间复杂度的问题只能用贪心求解
+
 [646. 最长数对链](https://leetcode.cn/problems/maximum-length-of-pair-chain/)
 
 [673. 最长递增子序列的个数](https://leetcode.cn/problems/number-of-longest-increasing-subsequence/)
