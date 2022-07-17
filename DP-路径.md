@@ -5,13 +5,14 @@
 
 ## 题目
 
-[]()
 
 [62. 不同路径](https://leetcode.cn/problems/unique-paths/)
 
 [63. 不同路径 II](https://leetcode.cn/problems/unique-paths-ii/)
 
 [64. 最小路径和](https://leetcode.cn/problems/minimum-path-sum/submissions/)
+
+[174. 地下城游戏](https://leetcode.cn/problems/dungeon-game/)这个存在着资源消耗，但是从右下往左上走的话就可以降维了
 
 [1301. 最大得分的路径数目](https://leetcode.cn/problems/number-of-paths-with-max-score/) 其实这是道简单题，不存在着资源消耗的说法，每次更新dp的时候更新f即可
 
