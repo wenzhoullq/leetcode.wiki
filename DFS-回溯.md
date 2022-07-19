@@ -193,6 +193,8 @@ direct回溯最主要在于对四个方向回溯
 
 [130. 被围绕的区域](https://leetcode.cn/problems/surrounded-regions/)
 
+[200. 岛屿数量](https://leetcode.cn/problems/number-of-islands/)
+
 ## 非direct回溯
 
 ```java
