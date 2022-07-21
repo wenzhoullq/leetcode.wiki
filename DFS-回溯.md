@@ -115,7 +115,7 @@ direct回溯最主要在于对四个方向回溯
 
 [79. 单词搜索](https://leetcode.cn/problems/word-search/)
 
-[212. 单词搜索 II](https://leetcode-cn.com/problems/word-search-ii/)
+[212. 单词搜索 II](https://leetcode-cn.com/problems/word-search-ii/) 可以使用字典树剪枝
 
 ### 求最大数量
 
