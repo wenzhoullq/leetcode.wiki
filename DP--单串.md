@@ -7,7 +7,10 @@
 ## 模板
 
 lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同时它还是依赖于dp[0->i-1]的,从dp[0->i-1]中寻找满足题意的dp[j]于dp[i]进行比较；
+
 如果遇到多维度比较，则先让一个维度排列好
+
+！！！！注意： dp[i]的含义是 以i为结尾的最长上升子序列，并非在[0,i]之间的最长上升子序列
 * 模板一
 ```java
    int[] dp;
@@ -47,6 +50,8 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 * 题目
 
 [导弹拦截](https://www.luogu.com.cn/problem/P1020) 最长递增子序列（非严格递增）的长度=最长递减子序列的个数
+
+[P1091 合唱队形](https://www.luogu.com.cn/problem/P1091) 左右取
 
 [300. 最长递增子序列](https://leetcode.cn/problems/longest-increasing-subsequence/)
 
