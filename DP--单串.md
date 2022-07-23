@@ -46,6 +46,8 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 
 * 题目
 
+[导弹拦截](https://www.luogu.com.cn/problem/P1020) 最长递增子序列（非严格递增）的长度=最长递减子序列的个数
+
 [300. 最长递增子序列](https://leetcode.cn/problems/longest-increasing-subsequence/)
 
 [354. 俄罗斯套娃信封问题](https://leetcode.cn/problems/russian-doll-envelopes/)
