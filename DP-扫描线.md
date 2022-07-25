@@ -14,7 +14,7 @@
 
 ## 题目
 
-[P1868 饥饿的奶牛] 
+[P1868 饥饿的奶牛](https://www.luogu.com.cn/problem/P1868) 
 
 [1235. 规划兼职工作](https://leetcode-cn.com/problems/maximum-profit-in-job-scheduling/)
 
