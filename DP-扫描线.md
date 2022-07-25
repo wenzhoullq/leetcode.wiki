@@ -1,5 +1,6 @@
 ## 模板
-它和贪心中的区间贪心是非常相似的，只不过一个是取一个区间的最大值，而DP-时间序列则是求累计和
+本质上也是线性DP,它依赖的是dp[1,n-1],然后查找满足的下标，与lis不同的是，它倒推找到的就是最大值了，找到就可以break了
+
 ```java
     int[][] dp=new int[len+1][2];
     Arrays.sort(events,(a,b)->a[1]-b[1]);//结束时间排序
@@ -12,6 +13,8 @@
 ``` 
 
 ## 题目
+
+[P1868 饥饿的奶牛] 
 
 [1235. 规划兼职工作](https://leetcode-cn.com/problems/maximum-profit-in-job-scheduling/)
 
