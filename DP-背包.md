@@ -51,6 +51,8 @@
 
 [1049. 最后一块石头的重量 II](https://leetcode.cn/problems/last-stone-weight-ii/)这题推出01背包问题的思路比较有意思，因为可以放回，所以我把分为两部分，一部分是小于一半中找到最大的，然后总量-小于一半的最大的*2即可
 
+[P1541 [NOIP2010 提高组] 乌龟棋](https://www.luogu.com.cn/problem/P1541) 也是根据资源进行更新的
+
 ## 题目
 
 ## 完全背包问题
