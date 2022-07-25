@@ -104,6 +104,8 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 
 [123. 买卖股票的最佳时机 III](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iii/)
 
+[188. 买卖股票的最佳时机 IV](https://leetcode.cn/problems/best-time-to-buy-and-sell-stock-iv/)
+
 * 打家劫舍
 
 [198. 打家劫舍](https://leetcode.cn/problems/house-robber/)
