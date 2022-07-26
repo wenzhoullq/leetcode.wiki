@@ -91,6 +91,7 @@
 
 [AcWing 603. 打怪兽](https://www.acwing.com/solution/acwing/content/12369/) 三维，但是可以降低到二维
 
+[P1855 榨取kkksc03](https://www.luogu.com.cn/problem/P1855)
 # 混合背包问题
 
 部分资源是有限的，部分资源是无限的
