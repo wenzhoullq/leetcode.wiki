@@ -47,6 +47,8 @@
 
 ## 题目
 
+[P1048 [NOIP2005 普及组] 采药](https://www.luogu.com.cn/problem/P1048#submit) 模板有一点点对不上，但是整体思路可以的
+
 [416. 分割等和子集](https://leetcode.cn/problems/partition-equal-subset-sum/submissions/)
 
 [1049. 最后一块石头的重量 II](https://leetcode.cn/problems/last-stone-weight-ii/)这题推出01背包问题的思路比较有意思，因为可以放回，所以我把分为两部分，一部分是小于一半中找到最大的，然后总量-小于一半的最大的*2即可
