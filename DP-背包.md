@@ -35,7 +35,7 @@
       for(int i=0;i<=k;i++) dp[0][i]=1;//对第0行进行初始化
       for(int i=1;i<k;i++){//先各个品种数进行遍历
           for(int j=0;j<=v;j++){//对于背包的体积进行遍历
-            dp[i][j]+=dp[i-1][j];//对截至品种i-1的所拥有的，其中不加入品种i的计算，即不选择第i-1品种
+            dp[i][j]=dp[i-1][j];//对截至品种i-1的所拥有的，其中不加入品种i的计算，即不选择第i-1品种
             if(j<nums[i]) continue;//排除不符合的
             dp[i][j]+=dp[i-1][j-nums[i-1]];//考虑进第i-1品种的
      }
@@ -47,7 +47,9 @@
 
 ## 题目
 
-[P1048 [NOIP2005 普及组] 采药](https://www.luogu.com.cn/problem/P1048#submit) 模板有一点点对不上，但是整体思路可以的
+[P1048 [NOIP2005 普及组] 采药](https://www.luogu.com.cn/problem/P1048#submit) 
+
+[P1060 [NOIP2006 普及组] 开心的金明](https://www.luogu.com.cn/record/81265358)
 
 [416. 分割等和子集](https://leetcode.cn/problems/partition-equal-subset-sum/submissions/)
 
