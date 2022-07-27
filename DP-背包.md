@@ -98,13 +98,27 @@
 
 # 分组背包题
 
-先将物品分组，再通过组别-容量-个体进行，组别也是有方法的
+先将物品分组，再通过**组别-容量-个体**进行遍历，用二维比价好，一维老是容易出各种问题
 ```java
-for(int k = 1; k <= n; k ++)//组数
-    for(int j = m; j >= 0; j --)
-        for(int i = 1; i <= j; i ++)//
-            f[j] = Math.max(f[j], f[j - w[i][j]] + a[i][j]);
+for(){
+   w[i]=
+   v[i]=
+   tn=Math.max(tn,t);//组数
+    team[t]++;//第几组的个数
+   g[t][team[t]]=i;//第几组第几个映射为正常的序列
+}
+f[][]
+for(int i=1;i<=tn;i++)
+     for(int j=m;j>=0;j--)
+             for(int k=1;k<=team[i];k++)
+                     f[i][j] = 
 ```
+
+## 题目
+
+[P1757 通天之分组背包](https://www.luogu.com.cn/problem/P1757)
+
+[1155. 掷骰子的N种方法](https://leetcode.cn/problems/number-of-dice-rolls-with-target-sum/)
 
 ## 品种遍历题
 
