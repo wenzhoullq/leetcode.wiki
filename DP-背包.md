@@ -18,7 +18,7 @@
       int[][] dp=new int[k+1][v+1];//i是品种数，j是背包体积数
       for(int i=0;i<j;i++) dp[0][nums[0]]=1;//初始化第0行
       for(int i=1;i<=k;i++){//先对品种数进行遍历
-          for(int j=0;j<=v;j++){//对于背包的体积进行遍历
+          for(int j=0;j<=v;j++){//对于背包的体积进行遍历, j=0是比较容易遗漏的点
               if(体积<品种所具备的资源||前面的组合无法构成) continue;//||后面部分值得思考
             //根据题目类型进行操作
    }
@@ -50,6 +50,8 @@
 [P1048 [NOIP2005 普及组] 采药](https://www.luogu.com.cn/problem/P1048#submit) 
 
 [P1060 [NOIP2006 普及组] 开心的金明](https://www.luogu.com.cn/record/81265358)
+
+[P2946 [USACO09MAR]Cow Frisbee Team S](https://www.luogu.com.cn/problem/P2946)
 
 [416. 分割等和子集](https://leetcode.cn/problems/partition-equal-subset-sum/submissions/)
 
