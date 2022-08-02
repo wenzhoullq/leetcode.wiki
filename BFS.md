@@ -137,6 +137,8 @@ int bfs(int starty,int startx,int target){
 
 ## 题目
 
+[推箱子](https://www.nowcoder.com/questionTerminal/d66a7a8b8e8a4acca7b1e1c8ef476354?f=discussion) 用set来记录多状态
+
 [403. 青蛙过河](https://leetcode-cn.com/problems/frog-jump/)
 
 [488. 祖玛游戏](https://leetcode-cn.com/problems/zuma-game/)
