@@ -12,7 +12,14 @@
     for(j=i-1) //枚举区间起点
 ```
 ## 题目
+
+* 区间博弈    
+
+dp代表（i,j）内先手，用num[i]-dp代表自己手里的数目
+
 [486. 预测赢家](https://leetcode.cn/problems/predict-the-winner/)
+
+[877. 石子游戏](https://leetcode.cn/problems/stone-game/)
 # 取后有影响
 因为取后有影响，因此区间的起点和终点并非i和j，而是第三层循环的枚举点
 ```java
