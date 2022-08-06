@@ -8,6 +8,8 @@
 
 [P1880 [NOI1995] 石子合并](https://www.luogu.com.cn/problem/P1880) 破环成链
 
+[P3146 [USACO16OPEN] 2048](https://www.luogu.com.cn/problem/P3146)
+
 # 分析
 
 
