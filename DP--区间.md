@@ -6,6 +6,8 @@
 
 [合并金币](https://www.nowcoder.com/questionTerminal/6d3ccbc5b6ad4f12b8fe4c97eaf969e0)
 
+[P1880 [NOI1995] 石子合并](https://www.luogu.com.cn/problem/P1880) 破环成链
+
 # 分析
 
 
