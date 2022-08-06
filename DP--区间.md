@@ -1,4 +1,14 @@
+# 闭区间
+ 
+像合并类的，采用的是闭区间，代价是前缀和
+
+## 
+
+[合并金币](https://www.nowcoder.com/questionTerminal/6d3ccbc5b6ad4f12b8fe4c97eaf969e0)
+
 # 分析
+
+
  这里的dp是开区间
 ```java
      for(i)//枚举区间长度
