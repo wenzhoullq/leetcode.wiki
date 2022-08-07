@@ -2,6 +2,14 @@
 
 依赖于前面发生过的一个
 
+## 字符串dp
+
+dp[i][j]表示的是前i个最后一个字符为s.charAt(i) [即j] 的子序列的最长长度，那么搜索得肯定是在j里寻找
+
+## 题目
+
+[6138. 最长理想子序列](https://leetcode.cn/problems/longest-ideal-subsequence/)
+
 ## 最长上升子序列（lis）
 
 ## 模板
