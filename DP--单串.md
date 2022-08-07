@@ -2,14 +2,15 @@
 
 依赖于前面发生过的一个
 
-## 字符串dp
+## 其他
 
-dp[i][j]表示的是前i个最后一个字符[即s.charAt(i),和j等价]的子序列，那么搜索得肯定是在j里寻找
+因为我们要枚举XX（如字符） 所以我们第二维定义为字符
 
 ## 题目
 
 [6138. 最长理想子序列](https://leetcode.cn/problems/longest-ideal-subsequence/)
 
+[P4310 绝世好题](https://www.luogu.com.cn/problem/P4310) 位运算的时候，是对所有的进行更新
 ## 最长上升子序列（lis）
 
 ## 模板
