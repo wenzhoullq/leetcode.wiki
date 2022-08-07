@@ -6,6 +6,8 @@
 
 因为我们要枚举XX（如字符） 所以我们第二维定义为字符
 
+压缩数组到一维，就可以抽象出题型为 先找最大值，再更新最大值
+
 ## 题目
 
 [6138. 最长理想子序列](https://leetcode.cn/problems/longest-ideal-subsequence/)
