@@ -10,6 +10,8 @@
 
 ## 题目
 
+[32. 最长有效括号](https://leetcode.cn/problems/longest-valid-parentheses/)
+
 [6138. 最长理想子序列](https://leetcode.cn/problems/longest-ideal-subsequence/)
 
 [P4310 绝世好题](https://www.luogu.com.cn/problem/P4310) 位运算的时候，是对所有的进行更新
