@@ -9,7 +9,7 @@
             for(int j=1;j<=len2;j++){
                char c2=p.charAt(j-1);
               if(C1==c2) //如果相同
-              else 如果不同,则从dp[i][j-1]和dp[i-1][j-1]中取
+              else 如果是长度,则从dp[i][j-1]和dp[i-1][j-1]中取，如果是boolean，则观察*是否能匹配长度为0的字符序列
             }
         }
         return dp[len1][len2];
