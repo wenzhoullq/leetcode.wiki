@@ -2,7 +2,7 @@
 ```java
      int len1=s.length(),len2=p.length();
         [][] dp=new [len1+1][len2+1]; //dp的类型就是返回的类型
-        for(int i=1;i<=len2;i++) dp[0][]//注意dp[0][i]的初始化，可能存在
+        for(int i=1;i<=len2;i++) dp[0][]//注意dp[0][i]的初始化，注意是boolean且*可以匹配长度为0的字符串
 
         for(int i=1;i<=len1;i++){
             char c1=s.charAt(i-1);
