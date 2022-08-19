@@ -29,6 +29,7 @@
 # 01背包问题 (有限个也算01背包问题)
 
 ## 模板
+注：如果数量有2000个的话，枚举必超时，因此需要优化，把个数优化成1个，2个，4个这样的二进制，这可以表达所有的数字，如果减完之后的s还不为0的话,则再新增一个s，这样就转化为0-1背包问题了
 ```java
       int[] dp=new int[v+1];//i是品种数，j是背包体积数
       Arrays.fill(dp,-1);对第0行进行初始化
@@ -48,6 +49,10 @@
 
 
 ## 题目
+
+[#163. 多重背包1](http://oj.daimayuan.top/problem/163)
+
+[#164. 多重背包2](http://oj.daimayuan.top/problem/164)
 
 [P1048 [NOIP2005 普及组] 采药](https://www.luogu.com.cn/problem/P1048#submit) 
 
@@ -93,7 +98,7 @@
 
 ## 题目
 
-[#163. 多重背包1](http://oj.daimayuan.top/problem/163)
+
 
 ## 题目
 [P1541 [NOIP2010 提高组] 乌龟棋](https://www.luogu.com.cn/problem/P1541) 也是根据资源进行更新的
