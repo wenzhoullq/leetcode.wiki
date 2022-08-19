@@ -26,19 +26,21 @@
 
 ```
 
-# 01背包问题 
-
+# 01背包问题 (有限个也算01背包问题)
 
 ## 模板
 ```java
-      int[][] dp=new int[k+1][v+1];//i是品种数，j是背包体积数
-      for(int i=0;i<=k;i++) dp[0][i]=1;//对第0行进行初始化
+      int[] dp=new int[v+1];//i是品种数，j是背包体积数
+      Arrays.fill(dp,-1);对第0行进行初始化
+      dp[0]=0;
       for(int i=1;i<k;i++){//先各个品种数进行遍历
-          for(int j=0;j<=v;j++){//对于背包的体积进行遍历
-            dp[i][j]=dp[i-1][j];//对截至品种i-1的所拥有的，其中不加入品种i的计算，即不选择第i-1品种
+         for(int k=1;k<= num;k++){//如果存在次数，先对次数遍历
+          for(int j=v;j>=0;j--){//对于背包的体积进行遍历
             if(j<nums[i]) continue;//排除不符合的
-            dp[i][j]+=dp[i-1][j-nums[i-1]];//考虑进第i-1品种的
+             if(dp[i-1][j-nums[i-1]]!=-1)
+            dp[i][j]= Math.max(dp[i][j],dp[i-1][j-nums[i-1]]+);//一般考虑max形式，这样无论是资源还是什么都是通用模板
      }
+}
         return dp[i][j];
 }
 
@@ -65,13 +67,14 @@
 
 资源是无限的
 ```java
-      int[][] dp=new int[k+1][v+1];//i是品种数，j是背包体积数
-      for(int i=0;i<=v;i++) dp[0][i]=1;//对第0行初始化
-      for(int i=1;i<=k;i++){//先对品种数进行遍历
+      int[] dp=new int[v+1];//i是品种数，j是背包体积数
+      Arrays.fill(dp,-1);//对第0行初始化
+      dp[0]=0;
+      for(int i=1;i<=n;i++){//先对品种数进行遍历
           for(int j=0;j<=v;j++){//对于背包的体积进行遍历
-            dp[i][j]+=dp[i-1][j];//不选择i-1品种
             if(j<nums[i-1]) continue;
-            dp[i][j]+=dp[i][j-nums[i-1]];//本来应该是for(k=nums[i];k<=j;k++) dp[i][j]+=dp[i-1][k-nums[i-1]];(截至i-1品种+i品种的),但是这里因为在前面dp[i][j-nums[i-1]]已经完成这样的工作，因此可以直接选择它
+             if(dp[j-nums[i-1]]!=-1)
+            dp[j]=Math.max(dp[j],dp[j-nums[i-1]]+);
            }
         }
 ```
@@ -86,7 +89,11 @@
 
 # 多维背包问题
 
-涉及到多个维度的背包问题
+涉及到多个维度的背包问题,这里的维度主要是指价值
+
+## 题目
+
+[#163. 多重背包1](http://oj.daimayuan.top/problem/163)
 
 ## 题目
 [P1541 [NOIP2010 提高组] 乌龟棋](https://www.luogu.com.cn/problem/P1541) 也是根据资源进行更新的
