@@ -116,21 +116,36 @@
 
 先将物品分组，再通过**组别-容量-个体**进行遍历，用二维比价好，一维老是容易出各种问题
 ```java
-for(){
-   w[i]=
-   v[i]=
-   tn=Math.max(tn,t);//组数
-    team[t]++;//第几组的个数
-   g[t][team[t]]=i;//第几组第几个映射为正常的序列
-}
-f[][]
-for(int i=1;i<=tn;i++)
-     for(int j=m;j>=0;j--)
-             for(int k=1;k<=team[i];k++)
-                     f[i][j] = 
+ int  m = in.nextInt(),n=in.nextInt();
+        int[][][] arr = new int[m+1][m+1][2];//0是体积,1是收益
+        int[] team = new int[m+1];
+        for( int i=1;i<=m;i++){
+                int t= in.nextInt(),v=in.nextInt(),p=in.nextInt();
+                team[t]++;
+                arr[t][team[t]][0] = v;
+                arr[t][team[t]][1] = p;
+        }
+        int[] dp =new int[n+1];
+        Arrays.fill(dp,-1);
+        dp[0]=0;
+        int ans=0;
+        for(int t=1;t<=m;t++){//遍历组，只能选一个
+            for(int j=n;j>=0;j--){//遍历体积，倒叙，这样就不会在同一个组里选到多个
+                for(int k=1;k<=team[t];k++){//遍历组里的物品
+                    if(j<arr[t][k][0]) continue ;
+                    if(dp[j-arr[t][k][0]]!=-1){
+                        dp[j]=Math.max(dp[j],dp[j-arr[t][k][0]]+arr[t][k][1]);
+                        ans=Math.max(ans,dp[j]);
+                    }
+                }
+            }
+        }
+        System.out.println(ans);
 ```
 
 ## 题目
+
+[分组背包](http://oj.daimayuan.top/course/5/problem/165)
 
 [P1757 通天之分组背包](https://www.luogu.com.cn/problem/P1757)
 
