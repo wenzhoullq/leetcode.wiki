@@ -111,7 +111,11 @@
 [P1855 榨取kkksc03](https://www.luogu.com.cn/problem/P1855)
 # 混合背包问题
 
-部分资源是有限的，部分资源是无限的
+0-1背包和完全背包的混合体，只需将他们分成不同组即可
+
+## 题目
+
+[混合背包](http://oj.daimayuan.top/course/5/problem/169)
 
 # 分组背包题
 
