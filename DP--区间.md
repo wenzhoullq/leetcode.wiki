@@ -6,6 +6,8 @@
 
 [石子合并](http://oj.daimayuan.top/course/5/problem/199)
 
+[201. 石子合并2](http://oj.daimayuan.top/problem/201) 破环成链，且最大值在长度为[0,len-1]上取
+
 [合并金币](https://www.nowcoder.com/questionTerminal/6d3ccbc5b6ad4f12b8fe4c97eaf969e0)
 
 [P1880 [NOI1995] 石子合并](https://www.luogu.com.cn/problem/P1880) 破环成链
