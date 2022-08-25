@@ -197,6 +197,10 @@ direct回溯最主要在于对四个方向回溯
 
 [200. 岛屿数量](https://leetcode.cn/problems/number-of-islands/)
 
+[695. 岛屿的最大面积](https://leetcode.cn/problems/max-area-of-island/)
+
+[1254. 统计封闭岛屿的数目](https://leetcode.cn/problems/number-of-closed-islands/)
+
 ## 非direct回溯
 
 ```java
