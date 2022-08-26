@@ -2,6 +2,13 @@
  
 像合并类的，采用的是闭区间，代价是前缀和
 
+```java
+   for(int i = 2 ; i <= len; i++) //枚举区间长度
+      for( int j = 0; j + i -1< len ;j++) //枚举起点
+             int k = j + i -1;           
+          for( int l = k; l <k ;l++) //枚举分割点，值得注意的是，因为分割点在l和l+1,因此 l < k 
+```
+
 ## 
 
 [石子合并](http://oj.daimayuan.top/course/5/problem/199)
@@ -14,22 +21,18 @@
 
 [P3146 [USACO16OPEN] 2048](https://www.luogu.com.cn/problem/P3146)
 
-# 分析
-
-
- 这里的dp是开区间
+#  开区间
+因为取后有影响，注意取得起点
 ```java
-     for(i)//枚举区间长度
-         for(j=i-1) //枚举区间起点  
-           for(k=j-1)// 枚举区间中的点
+     for(int i = 3 ; i<=len ;i++ )//枚举区间长度,注意取得初始长度
+         for(int j = 0;j + i -1< len;j++) // 枚举区间起点  
+               int k = j+ i -1;
+           for(int l = j + 1;l < k ; l++)// 枚举区间中的点,注意被取的起点和终点
 ```
-# 取后无影响
-取后无影响，那么起点和终点就是第二层循环的起点和长度
-```java
- for(i)//枚举区间长度
-    for(j=i-1) //枚举区间起点
-```
+
 ## 题目
+
+[312. 戳气球](https://leetcode.cn/problems/burst-balloons/)
 
 * 区间博弈    
 
@@ -38,14 +41,4 @@ dp代表（i,j）内先手，用num[i]-dp代表自己手里的数目
 [486. 预测赢家](https://leetcode.cn/problems/predict-the-winner/)
 
 [877. 石子游戏](https://leetcode.cn/problems/stone-game/)
-# 取后有影响
-因为取后有影响，因此区间的起点和终点并非i和j，而是第三层循环的枚举点
-```java
-     for(i)//枚举区间长度
-         for(j=i-1) //枚举区间起点  
-           for(k=j-1)// 枚举区间中的点
-```
 
-## 题目
-
-[312. 戳气球](https://leetcode.cn/problems/burst-balloons/)
