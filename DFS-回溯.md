@@ -270,6 +270,8 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 
 [140. 单词拆分 II](https://leetcode.cn/problems/word-break-ii/)
 
+[842. 将数组拆分成斐波那契序列](https://leetcode.cn/problems/split-array-into-fibonacci-sequence/)
+
 ## dfs
 
 ## 分析
