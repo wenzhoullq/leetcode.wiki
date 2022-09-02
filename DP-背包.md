@@ -88,6 +88,8 @@
 
 [322. 零钱兑换](https://leetcode.cn/problems/coin-change/) 用排列数来做更快
 
+[377. 组合总和 Ⅳ](https://leetcode.cn/problems/combination-sum-iv/)
+
 [518. 零钱兑换 II](https://leetcode.cn/problems/coin-change-2/)
 
 [1449. 数位成本和为目标值的最大数字](https://leetcode.cn/problems/form-largest-integer-with-digits-that-add-up-to-target/) 恰好用完这个出题点值得琢磨
