@@ -17,7 +17,11 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
     coach=-1;//这里需要注意的是，有可能遇到不满足的情况，因此需要初始化为-1；
     int dfs(){
         //如果coach被访问过，返回访问值
-        if(不满足) return ;//这里的不满足
+        if(到末端){
+           if(满足) return 1;
+           return 0;
+        }
+        
         int temp=0;//为什么设置temp=0来求，因为可能存在服务不满足的情况
         for(){
            if(不满足) continue;//这里的不满足和上面的不满足两者取其一，如何选择呢？一般来说，如果涉及到前值得比较，那么在这里比较；如果是不涉及，一般选择上方
@@ -44,6 +48,8 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 [1575. 统计所有可行路径](https://leetcode.cn/problems/count-all-possible-routes/) 
 
 [6110. 网格图中递增路径的数目](https://leetcode.cn/problems/number-of-increasing-paths-in-a-grid/)
+
+[6168. 恰好移动 k 步到达某一位置的方法数目](https://leetcode.cn/problems/number-of-ways-to-reach-a-position-after-exactly-k-steps/)
 
 ## 存在型 
 
