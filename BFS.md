@@ -171,43 +171,6 @@ xx是别的算法，BFS是用来找那个最小路径
 
 [778. 水位上升的泳池中游泳](https://leetcode-cn.com/problems/swim-in-rising-water/)
 
-## Dijkstra（优先队列）
-
-## 带权的最小路径 (spfa)
-
-改一行代码即可，经典模板,适合单源并且是坐标（0，0）到（m-1,n-1）的最小权重路径和
-
-## 模板
-```java
- int leny=grid.length,lenx=grid[0].length;
-        int[][] direct={{0,1},{0,-1},{1,0},{-1,0}},
-        dp=new int[leny][lenx];
-        for(int i=0;i<leny;i++) Arrays.fill(dp[i],Integer.MAX_VALUE);
-        dp[0][0]=0;
-        Queue<int[]> q=new PriorityQueue<>((a,b)->dp[a[0]][a[1]]-dp[b[0]][b[1]]);
-        q.add(new int[]{0,0});
-        while(!q.isEmpty()){
-            int[] temp=q.poll();
-            int y=temp[0],x=temp[1];
-            for(int[] dir:direct){
-                int yy=y+dir[0],xx=x+dir[1];
-                if(yy<0||yy==leny||xx<0||xx==lenx) continue;
-                int t=Math.max(dp[y][x],);//改这里即可
-                if(t>=dp[yy][xx]) continue;
-                dp[yy][xx]=t;
-                q.add(new int[]{yy,xx});
-            }
-        }
-        return dp[leny-1][lenx-1];
-```
-
-## 题目
-
-[778. 水位上升的泳池中游泳](https://leetcode.cn/problems/swim-in-rising-water/)
-
-[1631. 最小体力消耗路径](https://leetcode.cn/problems/path-with-minimum-effort/)
-
-[6081. 到达角落需要移除障碍物的最小数目](https://leetcode.cn/problems/minimum-obstacle-removal-to-reach-corner/)
 
 ## 构图+BFS
 
