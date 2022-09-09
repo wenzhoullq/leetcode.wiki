@@ -137,7 +137,9 @@ int bfs(int starty,int startx,int target){
 
 ## 题目
 
-[推箱子](https://www.nowcoder.com/questionTerminal/d66a7a8b8e8a4acca7b1e1c8ef476354?f=discussion) 用set来记录多状态
+[推箱子](https://www.nowcoder.com/questionTerminal/d66a7a8b8e8a4acca7b1e1c8ef476354?f=discussion) 用hash记录状态
+
+[864. 获取所有钥匙的最短路径](https://leetcode.cn/problems/shortest-path-to-get-all-keys/) （类似于推箱子）
 
 [403. 青蛙过河](https://leetcode-cn.com/problems/frog-jump/)
 
