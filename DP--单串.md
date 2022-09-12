@@ -1,3 +1,10 @@
+# dp_O(n)
+依赖于前面发生过的n个
+## 题目
+
+[279. 完全平方数](https://leetcode.cn/problems/perfect-squares/)
+
+[1278. 分割回文串 III](https://leetcode.cn/problems/palindrome-partitioning-iii/)
 # dp_O(1)
 
 依赖于前面发生过的一个
@@ -174,8 +181,3 @@ kadane算法是求最大的连续子串，因为依赖的是dp[i-1]，所以空�
 
 [338. 比特位计数](https://leetcode.cn/problems/counting-bits/)
 
-# dp_O(n)
-一般来说如果时间复杂度为O(n²)，如果n>2000，那么第二个循环会有优化
-## 题目
-
-[279. 完全平方数](https://leetcode.cn/problems/perfect-squares/)
