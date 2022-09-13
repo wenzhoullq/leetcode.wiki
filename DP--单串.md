@@ -4,7 +4,6 @@
 
 [279. 完全平方数](https://leetcode.cn/problems/perfect-squares/)
 
-[1278. 分割回文串 III](https://leetcode.cn/problems/palindrome-partitioning-iii/)
 # dp_O(1)
 
 依赖于前面发生过的一个
