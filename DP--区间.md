@@ -1,3 +1,28 @@
+# 枚举区间
+```java
+  //根据题意预处理
+ int[][] dp = new int[len][d+1];//注意len和d+1
+        for(int i = 0; i < len; i++) {
+            dp[i][1] = ;//初始化第一个区间
+        }
+        for(int i = 0; i < len ; i++){//从0 开始
+            for(int j = 2; j<= d; j++){//区间为1的已经处理过了,一直处理到j=d
+                dp[i][j] = INF;
+                for(int k = i ;k >=1 ;k--){//终点是k >= 1
+                    dp[i][j] = Math.min(dp[i][j],dp[k-1][j-1]+max);//注意k的处理
+                }
+            }
+        }
+        return dp[len-1][d];//注意下标
+```
+## 题目
+
+[813. 最大平均值和的分组](https://leetcode.cn/problems/largest-sum-of-averages/)
+
+[1278. 分割回文串 III](https://leetcode.cn/problems/palindrome-partitioning-iii/)
+
+[1335. 工作计划的最低难度](https://leetcode.cn/problems/minimum-difficulty-of-a-job-schedule/)
+
 # 闭区间
  
 像合并类的，采用的是闭区间，代价是前缀和
