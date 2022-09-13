@@ -1,8 +1,10 @@
-# dp_O(n)
-依赖于前面发生过的n个
+# dp_O(n) - 多状态
+依赖于前面发生过的n个且多状态
 ## 题目
 
 [279. 完全平方数](https://leetcode.cn/problems/perfect-squares/)
+
+[790. 多米诺和托米诺平铺](https://leetcode.cn/problems/domino-and-tromino-tiling/)
 
 [1278. 分割回文串 III](https://leetcode.cn/problems/palindrome-partitioning-iii/)
 # dp_O(1)
