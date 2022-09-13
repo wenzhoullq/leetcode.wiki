@@ -4,8 +4,6 @@
 
 [279. 完全平方数](https://leetcode.cn/problems/perfect-squares/)
 
-[790. 多米诺和托米诺平铺](https://leetcode.cn/problems/domino-and-tromino-tiling/)
-
 [1278. 分割回文串 III](https://leetcode.cn/problems/palindrome-partitioning-iii/)
 # dp_O(1)
 
@@ -20,6 +18,8 @@
 ## 题目
 
 [32. 最长有效括号](https://leetcode.cn/problems/longest-valid-parentheses/)
+
+[790. 多米诺和托米诺平铺](https://leetcode.cn/problems/domino-and-tromino-tiling/)
 
 [2209. 用地毯覆盖后的最少白色砖块](https://leetcode.cn/problems/minimum-white-tiles-after-covering-with-carpets/)
 
