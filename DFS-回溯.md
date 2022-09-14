@@ -241,6 +241,14 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 
 [797. 所有可能的路径](https://leetcode-cn.com/problems/all-paths-from-source-to-target/) 构图类dfs
 
+## 同行同列
+
+同行同列为相邻，而非邻接为相邻
+
+## 题目
+
+[947. 移除最多的同行或同列石头](https://leetcode.cn/problems/most-stones-removed-with-same-row-or-column/)
+
 ## 匹配性dfs
 
 与其他回溯不同的是，**它是通过i和j确定截取部分而不是一个个添加判断是否匹配**。
