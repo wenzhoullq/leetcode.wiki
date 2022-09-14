@@ -90,6 +90,8 @@ int bfs(int starty,int startx,int target){
 
 [637. 二叉树的层平均值](https://leetcode.cn/problems/average-of-levels-in-binary-tree/)
 
+[934. 最短的桥](https://leetcode.cn/problems/shortest-bridge/) 采用模板2降低时间复杂度
+
 [1609. 奇偶树](https://leetcode-cn.com/problems/even-odd-tree/)
 
 ## 拓扑排序
