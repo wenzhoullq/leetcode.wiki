@@ -1,3 +1,20 @@
+# 枚举区间(长度)
+```java
+        int len = arr.length;
+        int[] dp = new int[len+1];
+        for(int i = 1 ; i <= len ;i++){
+
+            for(int j = i  ; j >=Math.max(1,i-k+1); j--){//k是长度
+                //处理
+                dp[i] = Math.max(dp[i],dp[j-1]+___);
+            }
+        }
+        return dp[len];
+```
+## 题目
+
+[1043. 分隔数组以得到最大和](https://leetcode.cn/problems/partition-array-for-maximum-sum/)
+
 # 枚举区间(分割点）
 ```java
   //根据题意预处理
