@@ -2,13 +2,28 @@
 
 [kmp](https://oi-wiki.org/string/kmp/)
 
-next数组种，j=next[i-1]代表的是**前缀函数和后缀函数**已经**匹配上的长度**了，而每次i的滑动，仅仅只需要比较 str[j]和str[i]是否相等，如果相等则新的匹配上的长度是j+1,如果没有匹配上的话那么j=next[j-1](因为j代表的是长度，是从0到j位置,通过next数组更新新的长度)
+oiwiki解释的很清楚
 
 ## 模板
+
+``` java
+ int len = s.length();
+        int[] dp = new int[len];//前缀的长度
+        int max =0;
+        char[] str =s.toCharArray();
+        for(int i = 1 ; i < len ; i++ ){//i  是子串后缀的最后一个的下标
+            int j = dp[i-1];//j是字串前缀的下标
+            while(j>0&&str[j]!=str[i]) j = dp[j-1];
+            if(str[j]==str[i]) j++;
+            dp[i] = j;
+        }
+```
 
 ## 题目
 
 [1316. 不同的循环子字符串](https://leetcode.cn/problems/distinct-echo-substrings/)
+
+[1392. 最长快乐前缀](https://leetcode.cn/problems/longest-happy-prefix/)
 
 
 
