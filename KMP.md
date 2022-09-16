@@ -8,6 +8,8 @@ next数组种，j=next[i-1]代表的是**前缀函数和后缀函数**已经**�
 
 ## 题目
 
+[1316. 不同的循环子字符串](https://leetcode.cn/problems/distinct-echo-substrings/)
+
 
 
  
