@@ -41,6 +41,8 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 * 方案数型
 
+[[NOIP2008]传球游戏](https://ac.nowcoder.com/acm/contest/24213/1009) (用dp更快)
+
 [576. 出界的路径数](https://leetcode.cn/problems/out-of-boundary-paths/)
 
 [1444. 切披萨的方案数](https://leetcode.cn/problems/number-of-ways-of-cutting-a-pizza/)
