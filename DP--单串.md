@@ -4,6 +4,8 @@
 
 [279. 完全平方数](https://leetcode.cn/problems/perfect-squares/)
 
+[1416. 恢复数组](https://leetcode.cn/problems/restore-the-array/)
+
 # dp_O(1)
 
 依赖于前面发生过的一个
