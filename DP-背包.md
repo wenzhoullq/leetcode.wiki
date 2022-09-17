@@ -176,6 +176,10 @@
 
 [1155. 掷骰子的N种方法](https://leetcode.cn/problems/number-of-dice-rolls-with-target-sum/)
 
+[1269. 停在原地的方案数](https://leetcode.cn/problems/number-of-ways-to-stay-in-the-same-place-after-some-steps/) (因为需要返回，所以注意优化方法
+
+[舔狗舔到最后一无所有](https://ac.nowcoder.com/acm/contest/24213/1002)
+
 ## 附加价值
 
 ## 题目
