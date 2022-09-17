@@ -1,5 +1,6 @@
 ## 分析
 
+先学前缀数组和后缀数组，再学kmp
 [kmp](https://oi-wiki.org/string/kmp/)
 
 oiwiki解释的很清楚
