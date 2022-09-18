@@ -22,6 +22,8 @@
 
 [790. 多米诺和托米诺平铺](https://leetcode.cn/problems/domino-and-tromino-tiling/)
 
+[1411. 给 N x 3 网格图涂色的方案数](https://leetcode.cn/problems/number-of-ways-to-paint-n-3-grid/) (难点在于状态的设计 和 转移方程)
+
 [2209. 用地毯覆盖后的最少白色砖块](https://leetcode.cn/problems/minimum-white-tiles-after-covering-with-carpets/)
 
 [6138. 最长理想子序列](https://leetcode.cn/problems/longest-ideal-subsequence/)
