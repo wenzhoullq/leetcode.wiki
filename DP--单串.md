@@ -6,6 +6,8 @@
 
 [1416. 恢复数组](https://leetcode.cn/problems/restore-the-array/)
 
+[2266. 统计打字方案数](https://leetcode.cn/problems/count-number-of-texts/)(值得注意的是,遍历从后往前，遇到不满足的直接continue out)
+
 # dp_O(1)
 
 依赖于前面发生过的一个
