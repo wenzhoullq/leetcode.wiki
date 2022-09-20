@@ -117,6 +117,8 @@ direct回溯最主要在于对四个方向回溯
 
 [212. 单词搜索 II](https://leetcode-cn.com/problems/word-search-ii/) 可以使用字典树剪枝
 
+[cf.一个连通的迷宫，如何增加别的点让它继续联通](https://codeforces.com/problemset/problem/377/A)
+
 ### 求最大数量
 
 ### 模板
@@ -288,7 +290,7 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 
 [211. 添加与搜索单词 - 数据结构设计](https://leetcode-cn.com/problems/design-add-and-search-words-data-structure/submissions/) 字典树的dfs，值得注意的是，字典树中顺着查也是dfs
 
-[987. 二叉树的垂序遍历] (https://leetcode-cn.com/problems/vertical-order-traversal-of-a-binary-tree/) 多条件排序用优先队列
+[987. 二叉树的垂序遍历](https://leetcode-cn.com/problems/vertical-order-traversal-of-a-binary-tree/) 多条件排序用优先队列
 
 [1766. 互质树](https://leetcode-cn.com/problems/tree-of-coprimes/) 如何计算互质是重点，以及数据过多，先存储互质数
 
