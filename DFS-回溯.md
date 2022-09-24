@@ -292,5 +292,7 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 
 [987. 二叉树的垂序遍历](https://leetcode-cn.com/problems/vertical-order-traversal-of-a-binary-tree/) 多条件排序用优先队列
 
+[1255. 得分最高的单词集合](https://leetcode.cn/problems/maximum-score-words-formed-by-letters/)状态压缩
+
 [1766. 互质树](https://leetcode-cn.com/problems/tree-of-coprimes/) 如何计算互质是重点，以及数据过多，先存储互质数
 
