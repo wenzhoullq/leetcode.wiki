@@ -157,6 +157,8 @@ direct回溯最主要在于对四个方向回溯
 
 [1219. 黄金矿工](https://leetcode-cn.com/problems/path-with-maximum-gold/)
 
+[2101. 引爆最多的炸弹](https://leetcode.cn/problems/detonate-the-maximum-bombs/)
+
 ### 求最大长度
 
 ### 模板
