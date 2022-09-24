@@ -28,6 +28,8 @@
 
 [2209. 用地毯覆盖后的最少白色砖块](https://leetcode.cn/problems/minimum-white-tiles-after-covering-with-carpets/)
 
+[2327. 知道秘密的人数](https://leetcode.cn/problems/number-of-people-aware-of-a-secret/)(dp的设计是增加量而不是现存量)
+
 [6138. 最长理想子序列](https://leetcode.cn/problems/longest-ideal-subsequence/)
 
 [P4310 绝世好题](https://www.luogu.com.cn/problem/P4310) 位运算的时候，是对所有的进行更新
