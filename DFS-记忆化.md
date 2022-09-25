@@ -6,6 +6,8 @@
 
 dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且存在三个dfs会超时，因此需要化作动态规划的形式或则将一个dfs()优化掉
 
+对于树形DP的记忆化,需要一个map储存root节点
+
 ## 分类
 
 题目可以从两个角度进行分类，一个是从返回值的类型来分类，另一种是从dp的种类来分类
@@ -40,6 +42,8 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 [638. 大礼包](https://leetcode.cn/problems/shopping-offers/) 全是自买和全是礼包之间的抉择
 
 * 方案数型
+
+[LCP 64. 二叉树灯饰](https://leetcode.cn/problems/U7WvvU/)树形DP,同时还有打开多个的操作
 
 [[NOIP2008]传球游戏](https://ac.nowcoder.com/acm/contest/24213/1009) (用dp更快)
 
