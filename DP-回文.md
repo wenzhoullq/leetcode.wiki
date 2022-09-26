@@ -12,3 +12,18 @@
 ```
 
 ## 题目
+
+## 中心扩散
+
+```java
+     int left = len/2-1,right = len - left -1;
+     while(left>=0&&s1.charAt(left)==s2.charAt(right)){
+          left++;
+          right--;
+     }
+     return left == -1;
+```
+
+## 题目
+
+[1616. 分割两个字符串得到回文串](https://leetcode.cn/problems/split-two-strings-to-make-palindrome/) 先找中间扩散最大的,再找剩余的部分能否满足回文
