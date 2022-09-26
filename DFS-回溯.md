@@ -298,3 +298,5 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 
 [1766. 互质树](https://leetcode-cn.com/problems/tree-of-coprimes/) 如何计算互质是重点，以及数据过多，先存储互质数
 
+[2212. 射箭比赛中的最大得分](https://leetcode.cn/problems/maximum-points-in-an-archery-competition/)(数据大小为12,因此dfs)
+
