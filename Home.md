@@ -1,3 +1,19 @@
+## 快读快写
+
+```java
+
+import java.util.*;
+import java.io.*;
+public class Main {
+    public static void main(String[] args) throws IOException{
+        BufferedReader in = new BufferedReader(new InputStreamReader(System.in));
+        PrintWriter pw = new PrintWriter(new BufferedWriter(new OutputStreamWriter(System.out)))
+            
+    }
+}
+
+```
+
 ## 回文
 
 修改一个字符串的回文,是看他不一样的地方的数量和修改的次数之间的比较,k>=cnt/2,如abc，这里的cnt是3，只需要修改一次即可
