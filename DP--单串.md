@@ -106,6 +106,8 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 
 [1626. 无矛盾的最佳球队](https://leetcode.cn/problems/best-team-with-no-conflicts/)
 
+[1964. 找出到每个位置为止最长的有效障碍赛跑路线](https://leetcode.cn/problems/find-the-longest-valid-obstacle-course-at-each-position/)
+
 [2111. 使数组 K 递增的最少操作次数](https://leetcode.cn/problems/minimum-operations-to-make-the-array-k-increasing/)(分组lis)
 
 [面试题 08.13. 堆箱子](https://leetcode.cn/problems/pile-box-lcci/)
