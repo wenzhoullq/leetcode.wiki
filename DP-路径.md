@@ -16,6 +16,8 @@
 
 [1301. 最大得分的路径数目](https://leetcode.cn/problems/number-of-paths-with-max-score/) 其实这是道简单题，不存在着资源消耗的说法，每次更新dp的时候更新f即可
 
+[6203. 矩阵中和能被 K 整除的路径](https://leetcode.cn/problems/paths-in-matrix-whose-sum-is-divisible-by-k/)
+
 ## 向下行走路径
 
 ## 分析
