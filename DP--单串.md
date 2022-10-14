@@ -1,3 +1,30 @@
+# dp字符串
+
+以字符串形式求dp是非常常见的题目，它的精髓在于，如果是连续的则是枚举从这个字符串结尾开始到开头；如果是子序列的话，那么则划分为取和不取，dp的设计为dp[len][26],当然可以压缩到dp[26]，然后更新dp[s.charAt(i)]的数据。
+
+## 题目
+
+* 子序列
+
+```java
+long[][] dp = new long[len][26];
+        dp[0][str[0]-'a'] = 1;
+        for(int i = 1 ; i < len ;i++){
+            for(int j = 0; j < 26;j++){
+            }
+            dp[i][str[i]-'a'] =;
+        }
+        long ans = 0 ;
+         for(int i = 0 ; i < 26 ; i++){
+             ans= (ans+dp[len-1][i])%mod;
+         }
+        return (int)(ans);
+```
+
+[940. 不同的子序列 II](https://leetcode.cn/problems/distinct-subsequences-ii/)
+
+* 子数组
+
 # dp_O(n) - 多状态
 依赖于前面发生过的n个且多状态
 ## 题目
