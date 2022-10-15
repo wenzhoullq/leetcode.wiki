@@ -1,3 +1,25 @@
+# 枚举分组
+
+```java
+        int len = nums.length;
+        double[][] dp = new double[len+1][k+1];
+        for(int i = 1 ; i <= len ; i++){//初始化
+            dp[i][1] = sum[i]/i;
+        }    
+        for(int i = 2;i <= len; i++){//枚举终点
+            for(int j = 2; j <= k ;j++){//枚举分组
+                for(int l = 0; l <i ;l++){//枚举起点
+                    dp[i][j] = Math.max(dp[i][j],dp[l][j-1]+);
+                }
+            }
+        } 
+        return dp[len][k];
+```
+
+## 题目
+
+[813. 最大平均值和的分组](https://leetcode.cn/problems/largest-sum-of-averages/)
+
 # 枚举区间(长度)
 ```java
         int len = arr.length;
