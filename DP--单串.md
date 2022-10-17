@@ -25,8 +25,8 @@ long[][] dp = new long[len][26];
 
 * 子数组
 
-# dp_O(n) - 多状态
-依赖于前面发生过的n个且多状态
+# dp_O(k) - 多状态
+依赖于前面发生过的k个且多状态
 ## 题目
 
 [279. 完全平方数](https://leetcode.cn/problems/perfect-squares/)
@@ -34,6 +34,12 @@ long[][] dp = new long[len][26];
 [1416. 恢复数组](https://leetcode.cn/problems/restore-the-array/)
 
 [2266. 统计打字方案数](https://leetcode.cn/problems/count-number-of-texts/)(值得注意的是,遍历从后往前，遇到不满足的直接continue out)
+
+* 单调队列优化
+
+当k=n且n=1e5时暴力枚举会失效,因此需要单调队列优化
+
+[1696. 跳跃游戏 VI](https://leetcode.cn/problems/jump-game-vi/)
 
 # dp_O(1)
 
