@@ -1,3 +1,5 @@
+路径DP一定要先初始化,即对dp赋值-1,然后递推路径的时候需要上一层不为-1,易错点
+
 ## 右下行走路径
 
 ## 分析
@@ -17,6 +19,8 @@
 [1301. 最大得分的路径数目](https://leetcode.cn/problems/number-of-paths-with-max-score/) 其实这是道简单题，不存在着资源消耗的说法，每次更新dp的时候更新f即可
 
 [6203. 矩阵中和能被 K 整除的路径](https://leetcode.cn/problems/paths-in-matrix-whose-sum-is-divisible-by-k/)
+
+[1463. 摘樱桃 II](https://leetcode.cn/problems/cherry-pickup-ii/)
 
 ## 向下行走路径
 
