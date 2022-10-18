@@ -13,7 +13,7 @@ int[][] dp;
         int len=s.length();
         dp=new int[len][];
         for(int i=0;i<len;i++) Arrays.fill(dp[i],-1);
-        return dfs(0,true,false);
+        return dfs(0,true,false);// 这里的true和false牢记
     }
     int dfs(int index,boolean islimit,boolean isnum){
         if(index==len) return 根据不同情况return的值不同
