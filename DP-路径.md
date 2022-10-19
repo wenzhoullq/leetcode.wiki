@@ -20,7 +20,7 @@
 
 [6203. 矩阵中和能被 K 整除的路径](https://leetcode.cn/problems/paths-in-matrix-whose-sum-is-divisible-by-k/)
 
-[1463. 摘樱桃 II](https://leetcode.cn/problems/cherry-pickup-ii/)
+[1463. 摘樱桃 II](https://leetcode.cn/problems/cherry-pickup-ii/) 主要在于初始化，易漏
 
 ## 向下行走路径
 
