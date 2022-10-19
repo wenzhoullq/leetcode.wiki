@@ -63,6 +63,8 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 [139. 单词拆分](https://leetcode.cn/problems/word-break/)
 
+[802. 找到最终的安全状态](https://leetcode.cn/problems/find-eventual-safe-states/)
+
 [2267. 检查是否有合法括号字符串路径](https://leetcode.cn/problems/check-if-there-is-a-valid-parentheses-string-path/)
 
 ## 长度型 
