@@ -1,3 +1,6 @@
+## TyereeSet
+
+因为TreeSet的比较函数,TreeSet<Integer> ts = new TreeSet<>((a,b)->nums[a]!=nums[b]),即便是a!=b,在ts.add(a)和ts.add(b)中,a和b会被去重,因此如果想写,则需要改为TreeSet<Integer> ts = new TreeSet<>((a,b)->nums[a]!=nums[b]?nums[a]-nums[b]:a-b)
 ## 仅由字母构成的字符串
 
 仅由字母构成的字符串通常涉及到枚举，即一个int[] cnt = new int[26]的数组,然后枚举a-z字母
@@ -113,4 +116,4 @@ DP题有刷表和填表，刷表就是从现在已知的状态推未来的状态
 
 1.  如果求具体排序，则是dfs模板；
 2.  如果是求长度，则可以arrays.sort()后求滑动窗口；
-3.  如果是最长上升子序列/最长公共子序列等，则是dp,**它的精髓在于以这个字符结尾的子序列取和不取**
+3.  如果是最长上升子序列/最长公共子序列等，则是dp,**它的精髓在于以这个字符结尾的子序列取和不取**](https://mojie.nl/api/v1/client/subscribe?token=7ad7f17e3333a029d5806e0b35377478)](https://mojie.nl/api/v1/client/subscribe?token=7ad7f17e3333a029d5806e0b35377478)
