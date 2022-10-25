@@ -69,7 +69,9 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 ## 长度型 
 
+
 ## 模板
+一般用于最大/最长用这个模板,如果是最短/最小的话以bfs居多,非要用记忆化DFS的话,则是记录step+1慢慢剪枝
 ```java
     int dfs(int index){
         //如果coach被访问过，返回访问值
@@ -84,6 +86,8 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 ## 题目
 
+* 最大/长
+
 [397. 整数替换](https://leetcode.cn/problems/integer-replacement/)
 
 [329. 矩阵中的最长递增路径](https://leetcode.cn/problems/longest-increasing-path-in-a-matrix/submissions/)
@@ -92,11 +96,9 @@ dfs简单易懂，但是记忆化dfs有个**致命的弱点**：当n>=1e9时且�
 
 [1553. 吃掉 N 个橘子的最少天数](https://leetcode.cn/problems/minimum-number-of-days-to-eat-n-oranges/) 这题非常坑，第一个坑是如果按照模板来，**空间复杂度会超时**，因此需要简化dfs(n-1)+1部分，而这个简化是含有贪心思想；第二个坑是int[]的长度范围，需要用HashMap替代
 
-* lis(最长上市子序列)
+* 最小/短
 
-[300. 最长递增子序列](https://leetcode.cn/problems/longest-increasing-subsequence/)//lis可以用这个模板来做
-
-[1626. 无矛盾的最佳球队](https://leetcode.cn/problems/best-team-with-no-conflicts/)
+[1293. 网格中的最短路径](https://leetcode.cn/problems/shortest-path-in-a-grid-with-obstacles-elimination/)
 
 ## 字符串型
 
