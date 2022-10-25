@@ -151,6 +151,8 @@ int bfs(int starty,int startx,int target){
 
 [909. 蛇梯棋](https://leetcode-cn.com/problems/snakes-and-ladders/)
 
+[1293. 网格中的最短路径](https://leetcode.cn/problems/shortest-path-in-a-grid-with-obstacles-elimination/)
+
 [1284. 转化为全零矩阵的最少反转次数](https://leetcode.cn/problems/minimum-number-of-flips-to-convert-binary-matrix-to-zero-matrix/)
 
 [1298. 你能从盒子里获得的最大糖果数](https://leetcode.cn/problems/maximum-candies-you-can-get-from-boxes/)(加一个标志位，如果增加新的箱子则重新)
