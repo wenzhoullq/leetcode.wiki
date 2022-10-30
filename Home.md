@@ -1,4 +1,4 @@
-## TyereeSet
+## TreeSet
 
 因为TreeSet的比较函数,TreeSet<Integer> ts = new TreeSet<>((a,b)->nums[a]!=nums[b]),即便是a!=b,在ts.add(a)和ts.add(b)中,a和b会被去重,因此如果想写,则需要改为TreeSet<Integer> ts = new TreeSet<>((a,b)->nums[a]!=nums[b]?nums[a]-nums[b]:a-b)
 ## 仅由字母构成的字符串
