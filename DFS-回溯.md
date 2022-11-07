@@ -13,16 +13,15 @@
 
 ## 模板
 ```java
-    void flashback(int start,int target){
+    void dfs(int index,int target){
         if(target==0){
             ans.add(new LinkedList(temp));
             return ;
         }
-        for(int i=start;i<candidates.length;i++){// 如果 i=0的话则是全排列回溯
-            if(target-candidates[i]<0) return ;
-            temp.add(candidates[i]);
-            flashback(i,target-candidates[i]);
-            temp.removeLast();
+        if(index==len) return ;
+        dfs(index+1,target);
+        if(满足题意){
+        dfs(index+1,target-nums[index]);//下标的变化根据题意来,如果是全排列的话index+1变为0 
         }
     }
 ```
