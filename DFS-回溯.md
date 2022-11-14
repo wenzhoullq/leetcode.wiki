@@ -49,6 +49,14 @@
 
 [306. 累加数](https://leetcode-cn.com/problems/additive-number/)
 
+## 折半回溯
+
+回溯的最大是15,如果是30可以考虑折半回溯,即对前面取一半对后面取一半
+
+## 题目
+
+[805. 数组的均值分割](https://leetcode.cn/problems/split-array-with-same-average/) 细节比较多,一个是总的平均数和子数组的平均值一样,一个是转为求0即对全部的值-sum，另一个是可能会出现double,因此对每个数*len处理,最后一个是sum=0时候的特殊判断
+
 ## 子序列
 
 ## 模板
