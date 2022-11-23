@@ -9,10 +9,33 @@ for(int j = i ; j > 0; j-=(j&-j) 表示遍历j上为1的个数
 
 ## 题目
 
+
 [1255. 得分最高的单词集合](https://leetcode.cn/problems/maximum-score-words-formed-by-letters/)
 
 [1601. 最多可达成的换楼请求数目](https://leetcode.cn/problems/maximum-number-of-achievable-transfer-requests/)
 
+[1986. 完成任务的最少工作时间段](https://leetcode.cn/problems/minimum-number-of-work-sessions-to-finish-the-tasks/)
+
+* 状压双选
+
+```java
+ int len = nums.length, n = 1<<len;
+        int[] dp = new int[n];
+        for(int i = 0 ; i < n ; i++){
+            int k = Integer.bitCount(i);
+            if(k%2!=0) continue;
+            for(int j = 0 ; j < len-1;j++){
+                if(((i>>j)&1)==0) continue;//没有被选择的去除
+                for(int l = j + 1; l < len ;l++){
+                    if(((i>>l)&1)==0) continue;//没有被选择的去除
+                    dp[i] = Math.max(dp[i],dp[i^(1<<j)^(1<<l)] + );//去除被选择的
+                }
+            }
+        }
+        return dp[n-1];
+
+```
 [1799. N 次操作后的最大分数和](https://leetcode.cn/problems/maximize-score-after-n-operations/)
 
-[1986. 完成任务的最少工作时间段](https://leetcode.cn/problems/minimum-number-of-work-sessions-to-finish-the-tasks/)
+[1947. 最大兼容性评分和](https://leetcode.cn/problems/maximum-compatibility-score-sum/)（二分图,转换为状压）
+
