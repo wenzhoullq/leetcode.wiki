@@ -78,6 +78,8 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 
 如果遇到多维度比较，则先让一个维度排列好
 
+如果是放盒子之类的,如果求最大到最小，其实也可以从最小到最大排序
+
 ！！！！注意： dp[i]的含义是 **以i为结尾的最长上升子序列**，并非在[0,i]之间的最长上升子序列
 * 模板一
 ```java
@@ -86,7 +88,10 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
    for(int i=0;i<len;i++){
        for(int j=0;j<i;j++){
            if(j满足题意)
-             dp[i]=Math.max(dp[j]+,dp[i]);
+             {
+            dp[i]=Math.max(dp[j],dp[i]);
+            }
+            dp[i] +=;
              ans=Math.max(ans,dp[i]);
        }
    }
@@ -138,6 +143,8 @@ lis是最经典的单串问题，根据分析可知，它是依赖于dp_O(1)同�
 [1048. 最长字符串链](https://leetcode.cn/problems/longest-string-chain/)
 
 [1626. 无矛盾的最佳球队](https://leetcode.cn/problems/best-team-with-no-conflicts/)
+
+[1691. 堆叠长方体的最大高度](https://leetcode.cn/problems/maximum-height-by-stacking-cuboids/)(因为可以翻转，所以对c[i]进行排序
 
 [1964. 找出到每个位置为止最长的有效障碍赛跑路线](https://leetcode.cn/problems/find-the-longest-valid-obstacle-course-at-each-position/)
 
