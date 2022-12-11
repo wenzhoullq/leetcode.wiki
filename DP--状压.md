@@ -53,4 +53,4 @@ for(int j = i ; j > 0; j-=(j&-j) 表示遍历j上为1的个数
 dp[]的时候初始化上从1开始,因为无法选择j==0的
 
 ```
-[1681. 最小不兼容性](https://leetcode.cn/problems/minimum-incompatibility/)
+[1681. 最小不兼容性](https://leetcode.cn/problems/minimum-incompatibility/)(通过枚举子集
