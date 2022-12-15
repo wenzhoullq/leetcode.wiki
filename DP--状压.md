@@ -54,3 +54,9 @@ dp[]的时候初始化上从1开始,因为无法选择j==0的
 
 ```
 [1681. 最小不兼容性](https://leetcode.cn/problems/minimum-incompatibility/)(通过枚举子集
+
+* 状压拆分
+
+一般状压是n=15,如果遇到n=30,分成两部分进行状压,第一部分用map存储
+
+[805. 数组的均值分割](https://leetcode.cn/problems/split-array-with-same-average/)
