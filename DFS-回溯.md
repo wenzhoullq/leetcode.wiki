@@ -299,6 +299,8 @@ dfs是**boolean型**，因为没有方向数组，难点在于y和x的移动，�
 
 [211. 添加与搜索单词 - 数据结构设计](https://leetcode-cn.com/problems/design-add-and-search-words-data-structure/submissions/) 字典树的dfs，值得注意的是，字典树中顺着查也是dfs
 
+[753. 破解保险箱](https://leetcode.cn/problems/cracking-the-safe/)(hs去重
+
 [987. 二叉树的垂序遍历](https://leetcode-cn.com/problems/vertical-order-traversal-of-a-binary-tree/) 多条件排序用优先队列
 
 [1255. 得分最高的单词集合](https://leetcode.cn/problems/maximum-score-words-formed-by-letters/)状态压缩
