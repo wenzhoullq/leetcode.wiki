@@ -22,7 +22,7 @@
         n = parent.length;
         list = new List[n];
         for(int i = 0; i < n; i++) list[i] = new LinkedList<Integer>();
-        for(){//建树
+        for(){//建图
             list[].add()
             list[].add();
         }
@@ -48,10 +48,55 @@
 
 # 换根DP
 
-两次DFS,第一次DFS记录节点的个数和根的距离，第二次换根DP计算距离，和上一个根之间存在数学关系
+两次DFS，第一次dfs求的是往下的,第二次dfs求的是往上的,第一次dfs是先序遍历,第二次dfs是后序遍历
 
-## 题目
+## 单点距离
+down1[i]是点i往下的最大值,**不包括点i**,down2[i]是点i往下的第二大值,**不包括点i**,up[i]是i点往上的距离,其中down[]都是在dfs1中更新，up[]都是在dfs2中更新
+```java
+ //int[] up ,down1,down2 ;//
+ //初始化
+
+ dfs1(int cur,int fa){//只更新down[cur]
+     for(int son:list[cur]){
+       if(son==fa) continue;
+        int h = dfs1(son,cur)+price[son];
+        if(down1[cur]<=h){
+            down2[cur] = down1[cur];
+            down1[cur] = h;
+            p[cur] = son;
+         }else if(down2[cur]<h){
+            down2[cur] = h;
+        }
+     }
+  }
+ dfs2(int cur,int fa){//只更新up[son]
+     for(int son:list[cur]){
+       if(son==fa) continue;
+       //更新的都是son,如果更新的是cur的话,那么fa可能会不存在
+       if(p[cur] == son){
+            up[son] = Math.max(up[son],down1[cur]+);//如果是边加当前边,如果是值加prices[cur]
+        }else{
+            up[son] = Math.max(up[son],down2[cur]+);//如果是边加当前边,如果是值加prices[cur]
+       }
+       up[son] = Math.max(up[son],up[cur]+)//
+       dfs2(son,cur);
+    }
+ }
+```
+* 题目
 
 [310. 最小高度树](https://leetcode.cn/problems/minimum-height-trees/)
+
+[2538. 最大价值和与最小价值和的差值](https://leetcode.cn/problems/difference-between-maximum-and-minimum-price-sum/)
+
+[F - Expensive Expense-灵茶-2023.1.19](https://atcoder.jp/contests/abc222/tasks/abc222_f)
+
+## 总距离
+
+总距离指的是连通图中除点i以外,剩余点到该点的距离之和,和点数挂钩
+在一个图中，如果别的点到root的总距离为n，那么图中的任意一点i和除了它以外的全部点到该点i的距离相等（自反性）
+在一个连通图中，一共有n个点,如果增加一个点,那么总距离就增加n
+
+* 题目
 
 [834. 树中距离之和](https://leetcode.cn/problems/sum-of-distances-in-tree/)
