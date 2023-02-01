@@ -129,6 +129,7 @@ int bfs(int starty,int startx,int target){
 
 [1036. 逃离大迷宫](https://leetcode-cn.com/problems/escape-a-large-maze/)//值得注意的是，因为区域过大，不能使用visit[][]，需要使用hash算法的HashSet来替代，然后通过访问的格子数来确定是否被封锁
 
+[1129. 颜色交替的最短路径](https://leetcode.cn/problems/shortest-path-with-alternating-colors/)
 
 
 ## 多状态BFS
