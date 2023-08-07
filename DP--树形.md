@@ -1,11 +1,16 @@
 ## 二叉树形DP
-二叉树形DP是后序遍历从底部到顶返回，难的在于对状态的设计
-
+```java
+int[] ans = new int[2];//0是取,1是不取
+ans[0] = root.val + left[1] + right[1];
+ans[1] = Math.max(left[0],left[1])+Math.max(right[0],right[1]);
+```
 ## 题目
 
 [124. 二叉树中的最大路径和](https://leetcode.cn/problems/binary-tree-maximum-path-sum/)
 
 [337. 打家劫舍 III](https://leetcode.cn/problems/house-robber-iii/)
+
+[没有上司的舞会](https://www.luogu.com.cn/problem/P1352)
 
 [968. 监控二叉树](https://leetcode.cn/problems/binary-tree-cameras/)
 
