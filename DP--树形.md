@@ -14,38 +14,46 @@ ans[1] = Math.max(left[0],left[1])+Math.max(right[0],right[1]);
 
 [968. 监控二叉树](https://leetcode.cn/problems/binary-tree-cameras/)
 
-## 无向图树形DP
+## 建图树形DP
 
 ```java
-    int ans = 0,n;
     List<Integer>[] list ;
-    char[] str;
-    int[] parent;
     public int longestPath(int[] parent, String s) {
         this.parent = parent;
         str = s.toCharArray();
         n = parent.length;
         list = new List[n];
-        for(int i = 0; i < n; i++) list[i] = new LinkedList<Integer>();
+        Arrays.fill(list,e->new LinkedList<>());
         for(){//建图
-            list[].add()
-            list[].add();
+            int x , y;
+            list[x].add(y)
+            list[y].add(x);
         }
-        dfs(0,-1);
-        return ans;
+       int[] ans =  dfs(0,-1);
+        return Math.min/max(ans[0],ans[1]);
     }
-    dfs(int cur,int fa){
-        int max1 = 0, max2 = 0;
+    int[] dfs(int cur,int fa){
+         //如果是有向树且需要判断是不是叶子节点
+         if(list[cur].size()==1){
+          
+              }     
         for(int son :list[cur]){
             if(fa==son) continue;
-            int c = dfs(son,cur);
-            //处理
+            int[] c = dfs(son,cur);
+            get += c[1];
+            notget +=Math.min/max(c[0],c[1]);
         }
-        return ;
+        ans[0] = get;
+        ans[1] = notget; 
+        return ans;
     }
 
 ```
 ## 题目
+
+[1377. T 秒后青蛙的位置](https://leetcode.cn/problems/frog-position-after-t-seconds/)
+
+[2646. 最小化旅行的价格总和](https://leetcode.cn/problems/minimize-the-total-price-of-the-trips/)
 
 [6294. 最大价值和与最小价值和的差值](https://leetcode.cn/problems/difference-between-maximum-and-minimum-price-sum/)
 
