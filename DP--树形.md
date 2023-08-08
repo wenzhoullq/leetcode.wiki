@@ -33,13 +33,10 @@ ans[1] = Math.max(left[0],left[1])+Math.max(right[0],right[1]);
         return Math.min/max(ans[0],ans[1]);
     }
     int[] dfs(int cur,int fa){
-         //如果是有向树且需要判断是不是叶子节点
-         if(list[cur].size()==1){
-          
-              }     
         for(int son :list[cur]){
             if(fa==son) continue;
             int[] c = dfs(son,cur);
+            //如果是类似于树的直径的,那么ans需要在这里比较
             get += c[1];
             notget +=Math.min/max(c[0],c[1]);
         }
