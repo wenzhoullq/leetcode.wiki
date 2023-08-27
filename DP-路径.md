@@ -22,6 +22,8 @@
 
 [1463. 摘樱桃 II](https://leetcode.cn/problems/cherry-pickup-ii/) 主要在于初始化，易漏
 
+[1594. 矩阵的最大非负积](https://leetcode.cn/problems/maximum-non-negative-product-in-a-matrix/)(老老实实按照原版初始化好了)
+
 ## 向下行走路径
 
 ## 分析
