@@ -104,6 +104,8 @@ int bfs(int starty,int startx,int target){
 
 [210. 课程表 II](https://leetcode.cn/problems/course-schedule-ii/)
 
+[2360. 图中的最长环](https://leetcode.cn/problems/longest-cycle-in-a-graph/)先把非环的去掉,然后再进行dfs
+
 ## 无多状态BFS
 
 最为简单的BFS，但是需要注意的是，最多和最少的思路不一样，最多是终点出发探索所有的可能的出发点；最少是出发点最早发现可能的终点
