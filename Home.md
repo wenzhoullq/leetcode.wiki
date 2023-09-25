@@ -1,6 +1,19 @@
 ## TreeSet
 
 因为TreeSet的比较函数,TreeSet<Integer> ts = new TreeSet<>((a,b)->nums[a]!=nums[b]),即便是a!=b,在ts.add(a)和ts.add(b)中,a和b会被去重,因此如果想写,则需要改为TreeSet<Integer> ts = new TreeSet<>((a,b)->nums[a]!=nums[b]?nums[a]-nums[b]:a-b)
+
+## TreeMap 
+
+```java
+//合并
+ tm.merge(num,1,Integer::sum); //替代tm.put(num,tm.getOrDefault(num,0)+1);
+
+//按value降序
+       for(var e:tm.descendingMap().entrySet()){
+          int c = e.getKey(), num = e.getValue();
+       }
+```
+
 ## 仅由字母构成的字符串
 
 仅由字母构成的字符串通常涉及到枚举，即一个int[] cnt = new int[26]的数组,然后枚举a-z字母
