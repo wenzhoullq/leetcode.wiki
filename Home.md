@@ -100,6 +100,30 @@ DP题有刷表和填表，刷表就是从现在已知的状态推未来的状态
 | <= 10^14 | O(sqrt(n))           |                       |
 | -        | O(logn)              | 二分                  |
 
+## 数学
+
+···java
+    //快速幂
+    private long pow(long x, int n) {
+        long res = 1;
+        for (; n > 0; n /= 2) {
+            if (n % 2 > 0)
+                res = res * x % MOD;
+            x = x * x % MOD;
+        }
+        return res;
+    }
+
+    // 组合数
+    private long comb(long n, int k) {
+        long res = n;
+        for (int i = 2; i <= k; i++)
+            res = res * --n / i; 
+        return res % MOD;
+    }
+
+```
+
 ## ArrayListVSLinkedList
 
 容知ArrayLit底层是数组，而LinkedList底层是链表，如果涉及到get操作，那么选择ArrayList；因为数据较小的时候相差不大，但是数据较大的时候get方法的O(n)和O(1)就体现出来了
