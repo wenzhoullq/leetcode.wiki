@@ -115,7 +115,7 @@ DP题有刷表和填表，刷表就是从现在已知的状态推未来的状态
 
 ## 数学
 
-···java
+```java
     //快速幂
     private long pow(long x, int n) {
         long res = 1;
