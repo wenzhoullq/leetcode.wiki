@@ -74,32 +74,40 @@ down1[i]是点i往下的最大值,**不包括点i**,down2[i]是点i往下的第�
  //int[] up ,down1,down2 ;//
  //初始化
 
- dfs1(int cur,int fa){//只更新down[cur]
-     for(int son:list[cur]){
-       if(son==fa) continue;
-        int h = dfs1(son,cur)+price[son];
-        if(down1[cur]<=h){
-            down2[cur] = down1[cur];
-            down1[cur] = h;
-            p[cur] = son;
-         }else if(down2[cur]<h){
-            down2[cur] = h;
+    int[] ans,size;
+    int n;
+    List<Integer>[] list;
+    public int[] sumOfDistancesInTree(int n, int[][] edges) {
+        this.list = new List[n];
+        this.ans = new int[n];
+        this.size = new int[n];
+        this.n = n;
+        Arrays.setAll(list,e->new LinkedList<>());
+        for(int[] edge:edges){
+            int y = edge[0],x= edge[1];
+            list[y].add(x);
+            list[x].add(y);
         }
-     }
-  }
- dfs2(int cur,int fa){//只更新up[son]
-     for(int son:list[cur]){
-       if(son==fa) continue;
-       //更新的都是son,如果更新的是cur的话,那么fa可能会不存在
-       if(p[cur] == son){
-            up[son] = Math.max(up[son],down1[cur]+);//如果是边加当前边,如果是值加prices[cur]
-        }else{
-            up[son] = Math.max(up[son],down2[cur]+);//如果是边加当前边,如果是值加prices[cur]
-       }
-       up[son] = Math.max(up[son],up[cur]+)//
-       dfs2(son,cur);
+        dfs(-1,0,0);
+        reroot(-1,0);
+        return ans;
     }
- }
+    void dfs(int fa,int cur,int deep){
+        ans[0]+=deep;
+        size[cur] = 1;//额外维护的
+        for(int son:list[cur]){
+            if(son == fa) continue;
+            dfs(cur,son,deep+1);//后续遍历
+            size[cur]+= size[son];
+        }
+    }
+    void reroot(int fa, int cur){
+        for(int son:list[cur]){
+            if(son == fa) continue;
+            ans[son] =  ans[cur] + 相关数据;
+           reroot(cur,son);
+        }
+    }
 ```
 * 题目
 
