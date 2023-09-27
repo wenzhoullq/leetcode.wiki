@@ -66,7 +66,7 @@ ans[1] = Math.max(left[0],left[1])+Math.max(right[0],right[1]);
 
 第一次dfs,需要不断对ans[0]进行更新,并且第一次dfs是后序遍历
 
-第二次dfs,是对ans[son] = ans[cur] + 相关
+第二次dfs,是对ans[son] = ans[cur] + 相关,并且第二次dfs是先序遍历
 
 ## 单点距离
 down1[i]是点i往下的最大值,**不包括点i**,down2[i]是点i往下的第二大值,**不包括点i**,up[i]是i点往上的距离,其中down[]都是在dfs1中更新，up[]都是在dfs2中更新
