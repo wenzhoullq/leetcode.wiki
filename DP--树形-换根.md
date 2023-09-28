@@ -56,73 +56,7 @@ ans[1] = Math.max(left[0],left[1])+Math.max(right[0],right[1]);
 
 [2246. 相邻字符不同的最长路径](https://leetcode.cn/problems/longest-path-with-different-adjacent-characters/)
 
-# 换根DP
 
-[灵神讲的很清楚](https://leetcode.cn/problems/sum-of-distances-in-tree/solutions/2345592/tu-jie-yi-zhang-tu-miao-dong-huan-gen-dp-6bgb/)
 
-核心思想:
 
-两次dfs,最后时间复杂度为O(2n)
 
-第一次dfs,需要不断对ans[0]进行更新,并且第一次dfs是后序遍历
-
-第二次dfs,是对ans[son] = ans[cur] + 相关,并且第二次dfs是先序遍历
-
-## 单点距离
-down1[i]是点i往下的最大值,**不包括点i**,down2[i]是点i往下的第二大值,**不包括点i**,up[i]是i点往上的距离,其中down[]都是在dfs1中更新，up[]都是在dfs2中更新
-```java
- //int[] up ,down1,down2 ;//
- //初始化
-
-    int[] ans,size;
-    int n;
-    List<Integer>[] list;
-    public int[] sumOfDistancesInTree(int n, int[][] edges) {
-        this.list = new List[n];
-        this.ans = new int[n];
-        this.size = new int[n];
-        this.n = n;
-        Arrays.setAll(list,e->new LinkedList<>());
-        for(int[] edge:edges){
-            int y = edge[0],x= edge[1];
-            list[y].add(x);
-            list[x].add(y);
-        }
-        dfs(-1,0,0);
-        reroot(-1,0);
-        return ans;
-    }
-    void dfs(int fa,int cur,int deep){
-        ans[0]+=deep;
-        size[cur] = 1;//额外维护的
-        for(int son:list[cur]){
-            if(son == fa) continue;
-            dfs(cur,son,deep+1);//后续遍历
-            size[cur]+= size[son];
-        }
-    }
-    void reroot(int fa, int cur){
-        for(int son:list[cur]){
-            if(son == fa) continue;
-            ans[son] =  ans[cur] + 相关数据;
-           reroot(cur,son);
-        }
-    }
-```
-* 题目
-
-[310. 最小高度树](https://leetcode.cn/problems/minimum-height-trees/)
-
-[2538. 最大价值和与最小价值和的差值](https://leetcode.cn/problems/difference-between-maximum-and-minimum-price-sum/)
-
-[F - Expensive Expense-灵茶-2023.1.19](https://atcoder.jp/contests/abc222/tasks/abc222_f)
-
-## 总距离
-
-总距离指的是连通图中除点i以外,剩余点到该点的距离之和,和点数挂钩
-在一个图中，如果别的点到root的总距离为n，那么图中的任意一点i和除了它以外的全部点到该点i的距离相等（自反性）
-在一个连通图中，一共有n个点,如果增加一个点,那么总距离就增加n
-
-* 题目
-
-[834. 树中距离之和](https://leetcode.cn/problems/sum-of-distances-in-tree/)
