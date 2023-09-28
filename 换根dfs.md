@@ -8,7 +8,7 @@
 
 第一次dfs,并且第一次dfs是后序遍历
 
-第二次dfs,是对ans[son] = ans[cur] + 相关,并且第二次dfs是先序遍历
+第二次dfs,是对ans[son] = ans[cur] + 相关,并且第二次dfs是先序遍历（只会对son进行更新
 
 [灵神讲的很清楚](https://leetcode.cn/problems/sum-of-distances-in-tree/solutions/2345592/tu-jie-yi-zhang-tu-miao-dong-huan-gen-dp-6bgb/)
 
