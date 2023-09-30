@@ -29,7 +29,7 @@
 
 ```java
 // 如果max(nums[]) == 1e9,不能通过枚举点,只能通过枚举段,按结束然后二分查找最满足的段
-// 需要注意的细节是一个是二分的left = -1,另一个是枚举事件,要保留事件0,dp的事件是从1开始,但是存在事件0
+// 需要注意的细节是一个是二分的left = -1,另一个是枚举事件,要保留事件0,dp的事件是从1开始,但是存在事件0,不然会出现重复的累加
     int[][] arr;
     public int jobScheduling(int[] startTime, int[] endTime, int[] profit) {
         int n = startTime.length;
@@ -62,7 +62,16 @@
 
 模板1简单但是有局限,模板2通用
 
+## 模板一
+
 [2830. 销售利润最大化](https://leetcode.cn/problems/maximize-the-profit-as-the-salesman/)
 
 [2008. 出租车的最大盈利](https://leetcode.cn/problems/maximum-earnings-from-taxi/)
 
+## 模板二
+
+[1235. 规划兼职工作](https://leetcode.cn/problems/maximum-profit-in-job-scheduling/)
+
+[1751. 最多可以参加的会议数目 II](https://leetcode.cn/problems/maximum-number-of-events-that-can-be-attended-ii/)
+
+[2054. 两个最好的不重叠活动](https://leetcode.cn/problems/two-best-non-overlapping-events/)
