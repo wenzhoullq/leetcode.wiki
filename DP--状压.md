@@ -80,6 +80,9 @@ for(int i = 0 ; i < k ; i++){
 
 ```
 
+时间复杂度O(2^n * n)
+空间复杂度O(n)
+
 ## 题目
 
 [2172. 数组的最大与和](https://leetcode.cn/problems/maximum-and-sum-of-array/)
