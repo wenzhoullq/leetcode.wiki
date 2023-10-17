@@ -30,9 +30,13 @@ j&-j 取最低位的1
 
 dp[0] = 0;
 
+int n ;//n是被状压的对象
+
+int u = 1<<n;//u是全集
+
 for(int i = 0 ; i < k ; i++){
    for(int j = u - 1;  j > 0 ; j--){
-       for(int s = j ; s > 0; s = (s-1)&j){
+       for(int s = j ; s > 0; s = (s-1)&j){//枚举j的子集
          
         }
    }
@@ -49,6 +53,36 @@ for(int i = 0 ; i < k ; i++){
 * 题目 
 
 [2305. 公平分发饼干](https://leetcode.cn/problems/fair-distribution-of-cookies/)
+
+## 枚举数组和arr数组匹配
+
+存在俩数组,一个是枚举数组,一个是用于匹配的数组
+
+无需考虑匹配数组的实际是怎么分布的,只需考虑Integer.bitCount(i) 表明它是多少,因为在枚举的过程中会把所有的都会 i - > 匹配数组 匹配一遍
+
+考虑清楚哪个是枚举数组(状压谁)
+
+```java
+
+   int[] arr ;//匹配数组
+   int n ;//被状压的对象 
+   int u = (1<<n) ;
+   int[] dp = new int[u];
+   for(int i = 0 ; i < u ; i++){
+     int index = Integer.bitCount(i);
+     for(int j = 0 ; j < n ; j++){
+        if(((1<<j)&i)==0) continue;
+        dp[i] = Math.(dp[i],dp[i^(1<<j)] + arr[index-1] and 题目具体的计算);
+      }    
+   }
+    
+   return dp[u-1];//有时候答案并非dp[u-1],需要引入一个ans
+
+```
+
+## 题目
+
+[2172. 数组的最大与和](https://leetcode.cn/problems/maximum-and-sum-of-array/)
 
 ## 题目
 
