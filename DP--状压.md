@@ -91,6 +91,8 @@ for(int i = 0 ; i < k ; i++){
 
 [1799. N 次操作后的最大分数和](https://leetcode.cn/problems/maximize-score-after-n-operations/) 加一个预处理
 
+[1947. 最大兼容性评分和](https://leetcode.cn/problems/maximum-compatibility-score-sum/)
+
 ## 题目
 
 
