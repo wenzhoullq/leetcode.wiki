@@ -22,6 +22,23 @@
 
 j&-j 取最低位的1
 
+## 枚举子集即可
+
+```java
+ int n = nums.length, u = 1 << n;
+for(int i = 0; i < u ; i++){
+   for(int j = 0; j < n ; j++){
+     if(((1<<j)&i)==0) continue;
+    }
+}
+
+```
+
+时间复杂度O(2^n * n)
+
+[1255. 得分最高的单词集合](https://leetcode.cn/problems/maximum-score-words-formed-by-letters/)
+
+
 ## K次循环和状压
 
 ```java
