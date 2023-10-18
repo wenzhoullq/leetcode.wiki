@@ -54,6 +54,8 @@ for(int i = 0 ; i < k ; i++){
 
 [2305. 公平分发饼干](https://leetcode.cn/problems/fair-distribution-of-cookies/)
 
+[1434. 每个人戴不同帽子的方案数](https://leetcode.cn/problems/number-of-ways-to-wear-different-hats-to-each-other/) 变体,把帽子的枚举变成K
+
 ## 枚举数组和arr数组匹配
 
 存在俩数组,一个是枚举数组,一个是用于匹配的数组
