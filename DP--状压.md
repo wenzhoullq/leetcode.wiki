@@ -76,6 +76,8 @@ for(int i = 0 ; i < k ; i++){
 
 [1125. 最小的必要团队](https://leetcode.cn/problems/smallest-sufficient-team/) 不一样的点在于,不是通过 j^s , j&~s,进行枚举子集
 
+[1681. 最小不兼容性](https://leetcode.cn/problems/minimum-incompatibility/)
+
 ## 枚举数组和arr数组匹配
 
 存在俩数组,一个是枚举数组,一个是用于匹配的数组
