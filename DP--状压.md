@@ -38,6 +38,7 @@ for(int i = 0; i < u ; i++){
 
 [1255. 得分最高的单词集合](https://leetcode.cn/problems/maximum-score-words-formed-by-letters/)
 
+[1601. 最多可达成的换楼请求数目](https://leetcode.cn/problems/maximum-number-of-achievable-transfer-requests/)
 
 ## K次循环和状压
 
