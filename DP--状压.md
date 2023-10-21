@@ -42,6 +42,8 @@ for(int i = 0; i < u ; i++){
 
 ## K次循环和状压
 
+如果出现一个 0 < cnt < 100 和一个 0< n < 16的,考虑这种枚举
+
 ```java
 
 //可以考虑预处理
@@ -79,6 +81,8 @@ for(int i = 0 ; i < k ; i++){
 [1681. 最小不兼容性](https://leetcode.cn/problems/minimum-incompatibility/)
 
 [1349. 参加考试的最大学生数](https://leetcode.cn/problems/maximum-students-taking-exam/)
+
+[1655. 分配重复整数](https://leetcode.cn/problems/distribute-repeating-integers/)
 
 ## 枚举数组和arr数组匹配
 
