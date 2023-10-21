@@ -84,6 +84,8 @@ for(int i = 0 ; i < k ; i++){
 
 [1655. 分配重复整数](https://leetcode.cn/problems/distribute-repeating-integers/)
 
+[1986. 完成任务的最少工作时间段](https://leetcode.cn/problems/minimum-number-of-work-sessions-to-finish-the-tasks/) k = 1的
+
 ## 枚举数组和arr数组匹配
 
 存在俩数组,一个是枚举数组,一个是用于匹配的数组
