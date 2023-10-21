@@ -53,7 +53,7 @@ int n ;//n是被状压的对象
 int u = 1<<n;//u是全集
 
 for(int i = 0 ; i < k ; i++){
-   for(int j = u - 1;  j > 0 ; j--){
+   for(int j = u - 1;  j > 0 ; j--){//这种是枚举非空真子集,如果涉及到空集合,需要 int j = 0 ; j < u ; j++
        for(int s = j ; s > 0; s = (s-1)&j){//枚举j的子集
          
         }
@@ -77,6 +77,8 @@ for(int i = 0 ; i < k ; i++){
 [1125. 最小的必要团队](https://leetcode.cn/problems/smallest-sufficient-team/) 不一样的点在于,不是通过 j^s , j&~s,进行枚举子集
 
 [1681. 最小不兼容性](https://leetcode.cn/problems/minimum-incompatibility/)
+
+[1349. 参加考试的最大学生数](https://leetcode.cn/problems/maximum-students-taking-exam/)
 
 ## 枚举数组和arr数组匹配
 
