@@ -123,6 +123,8 @@ for(int i = 0 ; i < k ; i++){
 
 [1947. 最大兼容性评分和](https://leetcode.cn/problems/maximum-compatibility-score-sum/)
 
+[1879. 两个数组最小的异或值之和](https://leetcode.cn/problems/minimum-xor-sum-of-two-arrays/)
+
 ## 题目
 
 
