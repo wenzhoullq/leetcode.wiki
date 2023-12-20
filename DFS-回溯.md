@@ -12,6 +12,8 @@
 ## 经典回溯
 
 ## 模板
+
+* 递归
 ```java
     void dfs(int index,int target){
         if(target==0){
@@ -24,6 +26,18 @@
         dfs(index+1,target-nums[index]);//下标的变化根据题意来,如果是全排列的话index+1变为0 
         }
     }
+```
+* 非递归,二进制枚举 
+```java
+int n = str.length();
+for(int i = 1; i < (1<<n); i++){
+   int x = 0;
+   Integer.numberOfTrailingZeros(i);//代表被枚举的位置
+   for(int j = i ; j > 0 ; j = (j - 1) & i){
+      x =  具体运算;
+   }       
+   //处理
+}
 ```
 ## 分析
 
@@ -48,6 +62,8 @@
 [301. 删除无效的括号](https://leetcode-cn.com/problems/remove-invalid-parentheses/) (括号左右来回求可以匹配的左右括号最大值，然后选最大值的最小值作为target)
 
 [306. 累加数](https://leetcode-cn.com/problems/additive-number/)
+
+[灵茶2023.12.18](https://codeforces.com/contest/962/problem/C)
 
 ## 折半回溯
 
