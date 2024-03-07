@@ -79,7 +79,7 @@ public class Main {
    }
    // lcm 最小公倍数
    private static long lcm(long a,long b){
-          return a * b / gcd(a,b);
+          return a  / gcd(a,b) * b;
    }
 ```
 
