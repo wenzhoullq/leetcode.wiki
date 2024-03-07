@@ -72,6 +72,17 @@ public class Main {
 
 ```
 
+```java
+   // gcd 最小公约数
+   private static long gcd(long a,long b){
+	   return (a==0?b:gcd(b%a,a));
+   }
+   // lcm 最小公倍数
+   private static long lcm(long a,long b){
+          return a * b / gcd(a,b);
+   }
+```
+
 ## ArrayListVSLinkedList
 
 容知ArrayLit底层是数组，而LinkedList底层是链表，如果涉及到get操作，那么选择ArrayList；因为数据较小的时候相差不大，但是数据较大的时候get方法的O(n)和O(1)就体现出来了
