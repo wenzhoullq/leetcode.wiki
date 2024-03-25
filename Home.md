@@ -83,9 +83,21 @@ public class Main {
    }
 ```
 
-## ArrayListVSLinkedList
+## List
 
 容知ArrayLit底层是数组，而LinkedList底层是链表，如果涉及到get操作，那么选择ArrayList；因为数据较小的时候相差不大，但是数据较大的时候get方法的O(n)和O(1)就体现出来了
+
+* List转int[]
+
+```java
+     ans.stream().mapToInt(Integer::intValue).toArray();
+```
+
+* int[] 转 List
+
+```java
+      Array.asList();
+```
 
 ## 取模
 
