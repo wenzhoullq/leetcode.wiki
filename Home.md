@@ -73,7 +73,7 @@ public class Main {
 ```
 
 ```java
-   // gcd 最小公约数
+   // gcd 最大公约数
    private static long gcd(long a,long b){
 	   return (a==0?b:gcd(b%a,a));
    }
